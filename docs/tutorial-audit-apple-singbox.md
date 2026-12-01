@@ -35,17 +35,13 @@
 
 **未确认**：macOS 独立上架版本、首发日期、当前购买页分平台价格。README 对应 macOS 产品构建为 1.0.15（build 100），但它自己说明上架状态可能不同；源码 project.yml 又有默认 1.0.14，故教程明确标“商店版本未独立确认”，没有把 iOS lookup 的 1.0.14 当 Mac 最新。美国多平台商店页面显示免费，最终以 Mac 购买页为准。
 
-### 3. [Karing iOS](../src/data/tutorials/ios/karing.ts)
+### 3. [Hiddify iOS](../src/data/tutorials/ios/hiddify.ts)
 
-**原始来源**：
+**原始来源**（2026-12-01 将原 Karing 替换为 Hiddify 时核查）：
 
-- [README](https://raw.githubusercontent.com/KaringX/karing/main/README.md)：Flutter GUI、修改版 sing-box、iOS 15+；完整 Clash / 部分 clash.meta 配置兼容；iCloud（iOS/macOS）、局域网、WebDAV 和 ZIP 同步/备份。
-- [LICENSE.md](https://raw.githubusercontent.com/KaringX/karing/main/LICENSE.md)：GPLv3 或以后，另含衍生项目名称/暗示关联需许可的原文，不简单吞掉该限制。
-- [美国商店](https://apps.apple.com/us/app/karing/id6472431552) / [Apple lookup](https://itunes.apple.com/lookup?id=6472431552&country=us)：免费，SUPERNOVA NEBULA LLC；iOS 1.2.25.2802，2026-09-11T07:32:05Z；条目首发 2023-12-26T08:00:00Z；iOS 15。
-
-**改动**：不把无渠道说明的 1.2.26 作为 iOS 当前版；纠正商店首发。明确部分 Mihomo 配置兼容，移除“全平台完全一致”“随系统启动/常驻后台”“任意订阅都无损”等承诺。按 README 的添加配置链接示例描述导入，不编造设置菜单层级。
-
-**未确认**：项目真正首次公开日期、每项协议参数支持、具体手机界面每个按钮位置、各地区上架状态。官网 quickstart URL 返回 403，因此未用它支持任何菜单结论。
+- [官方网站](https://hiddify.com) / [使用指南](https://hiddify.com/app/How-to-use-Hiddify-app/) / [安装指南](https://hiddify.com/app/How-to-install-Hiddify-app/)：基于 sing-box 构建，iOS 需 15.5+；支持 sing-box、V2Ray、Clash、Clash Meta 订阅与一键/剪贴板/扫码/文件导入；提供 Auto 测速选路与 VPN / 代理模式切换。
+- [GitHub 仓库](https://github.com/hiddify/hiddify-app) / [README](https://raw.githubusercontent.com/hiddify/hiddify-app/main/README.md) / [LICENSE.md](https://raw.githubusercontent.com/hiddify/hiddify-app/main/LICENSE.md)：GPLv3 附 Hiddify 扩展条款（非商用、名称/界面限制、fork 源码公开要求等）；集成 sing-box 与 Xray-core 协议特性。
+- [美国商店](https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532) / [Apple lookup](https://itunes.apple.com/lookup?id=6596777532&country=us)：名称 Hiddify Proxy & VPN，免费，Holistic Resilience；iOS 5.9.15，2026-11-25T10:40:45Z；条目首发 2024-10-31T07:00:00Z；最低 iOS 15.5。
 
 ### 4. [Shadowrocket](../src/data/tutorials/ios/shadowrocket.ts)
 

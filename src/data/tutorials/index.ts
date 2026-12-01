@@ -4,7 +4,7 @@ import { getActiveContent } from '../../cms/content';
 import { shadowrocket } from './ios/shadowrocket';
 import { clashIos } from './ios/clash-ios';
 import { singBoxIos } from './ios/sing-box-ios';
-import { karing } from './ios/karing';
+import { hiddify } from './ios/hiddify';
 
 import { clashVergeRevMac } from './macos/clash-verge-rev-mac';
 import { clashMac } from './macos/clash-mac';
@@ -33,7 +33,7 @@ export const ALL_TOOLS: SoftwareTool[] = [
   shadowrocket,
   clashIos,
   singBoxIos,
-  karing,
+  hiddify,
   
   // macOS (4 tools)
   clashVergeRevMac,

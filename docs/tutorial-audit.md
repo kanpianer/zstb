@@ -12,7 +12,7 @@
 
 | 平台 | 教程 | 核查记录 |
 | --- | --- | --- |
-| iOS | Shadowrocket、Clash、sing-box、Karing | [Apple / sing-box 核查](<tutorial-audit-apple-singbox.md>) |
+| iOS | Shadowrocket、Clash、sing-box、Hiddify | [Apple / sing-box 核查](<tutorial-audit-apple-singbox.md>) |
 | macOS | Clash、sing-box | [Apple / sing-box 核查](<tutorial-audit-apple-singbox.md>) |
 | Android | sing-box | [Apple / sing-box 核查](<tutorial-audit-apple-singbox.md>) |
 | Windows | sing-box | [Apple / sing-box 核查](<tutorial-audit-apple-singbox.md>) |

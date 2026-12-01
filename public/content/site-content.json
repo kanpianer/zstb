@@ -297,94 +297,96 @@
       "changelog": []
     },
     {
-      "id": "karing",
-      "name": "Karing",
-      "shortName": "Karing",
+      "id": "hiddify",
+      "name": "Hiddify",
+      "shortName": "Hiddify",
       "system": "ios",
       "category": "apple",
-      "tagline": "导入多种订阅，在 iPhone 上连接 VPN",
-      "description": "Karing 是开源代理客户端，支持多种订阅和节点选择。Clash Meta 配置仅部分兼容，建议使用服务方提供的 Karing 适用订阅。",
-      "iconName": "Link2",
-      "badgeText": "多格式订阅代理",
+      "tagline": "开源跨平台代理客户端，导入多种订阅在 iPhone 上连接 VPN",
+      "description": "Hiddify 是基于 sing-box 与 Xray 特性的免费开源无广告代理客户端，支持多种订阅格式与协议，使用前需自行准备服务方提供的订阅或节点。",
+      "iconName": "Shield",
+      "badgeText": "多格式开源代理",
       "updatedAt": "2026-11-13",
       "isOpenSource": true,
-      "license": "GPL-3.0-or-later；附名称/关联声明限制，见 LICENSE.md",
-      "price": "美国 App Store：免费（2026-11-13 核查）",
-      "releasedAt": "2023-12-26",
-      "latestVersion": "1.2.25.2802（美国商店 API；2026-09-11 发布）",
-      "updatePath": "src/data/tutorials/ios/karing.ts",
-      "officialSite": "https://karing.app",
-      "githubRepo": "https://github.com/KaringX/karing",
-      "appStoreUrl": "https://apps.apple.com/us/app/karing/id6472431552",
+      "license": "GPL-3.0（附 Hiddify 扩展条款，含非商用及名称/界面限制，见 LICENSE.md）",
+      "price": "美国 App Store：免费（2026-12-01 核查）",
+      "releasedAt": "2024-10-31",
+      "latestVersion": "5.9.15（美国商店 API；2026-11-25 发布）",
+      "updatePath": "src/data/tutorials/ios/hiddify.ts",
+      "officialSite": "https://hiddify.com",
+      "githubRepo": "https://github.com/hiddify/hiddify-app",
+      "appStoreUrl": "https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532",
       "specs": {
-        "compatibility": "iOS 15.0 / iPadOS 15.0 或更高；本页仅介绍 iOS",
-        "architecture": "iPhone / iPad（Flutter；以商店设备列表为准）",
-        "coreEngine": "KaringX 修改版 sing-box（不是官方 SFI）",
+        "compatibility": "iOS 15.5 / iPadOS 15.5 或更高；本页仅介绍 iOS",
+        "architecture": "iPhone / iPad（Flutter；以商店兼容设备列表为准）",
+        "coreEngine": "sing-box（集成 Xray-core 特性）",
         "protocols": [
           "Shadowsocks",
-          "ShadowsocksR",
           "VMess",
           "VLESS（含 REALITY）",
           "Trojan",
-          "TUIC",
-          "SOCKS5",
-          "HTTP(S)",
           "Hysteria",
           "Hysteria 2",
+          "TUIC",
           "WireGuard",
+          "AmneziaWG",
+          "SSH",
           "AnyTLS",
-          "Mieru"
+          "ShadowTLS",
+          "NaïveProxy",
+          "Mieru",
+          "XHTTP"
         ],
-        "trafficHandling": "VPN/TUN 与 Karing 配置管理、路由规则"
+        "trafficHandling": "Apple NetworkExtension / VPN（可选整机 VPN 或本地代理模式）"
       },
       "tutorial": {
-        "overview": "Karing 可以导入多种订阅，选择节点后连接即可使用。下面从安装开始；更多说明见 [官方网站](https://karing.app)。",
+        "overview": "Hiddify 可以导入多种格式的订阅或单节点配置，支持自动测速选路与手动切换节点。更多说明见 [官方网站](https://hiddify.com) 与 [官方使用指南](https://hiddify.com/app/How-to-use-Hiddify-app/)。",
         "prerequisites": [
-          "iOS / iPadOS 15+ 与可下载应用的本人 Apple 账户",
-          "服务方提供的 Karing 兼容订阅；应用不附带节点",
-          "订阅包含凭据，请勿公开或交给不可信转换网站"
+          "iOS / iPadOS 15.5+ 与可下载应用的本人 Apple 账户（部分地区商店未上架）",
+          "服务方提供的订阅链接（支持 sing-box、V2Ray、Clash / Clash Meta 等格式）或个人配置；应用不附带可用节点",
+          "订阅链接包含账号凭据，请勿公开或交给不可信的在线转换网站"
         ],
         "steps": [
           {
             "stepNumber": 1,
-            "title": "安装 Karing",
-            "description": "通过官网的 App Store 入口安装，核对应用 ID 6472431552。地区可用性以商店为准，不使用不可信共享 Apple 账户。"
+            "title": "安装 Hiddify",
+            "description": "通过 [App Store 页面](https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532) 安装「Hiddify Proxy & VPN」，核对应用 ID 6596777532 与销售方 Holistic Resilience。若当前地区商店搜不到，需使用已上架地区的本人 Apple 账户，不使用不可信共享账号。"
           },
           {
             "stepNumber": 2,
-            "title": "添加订阅",
-            "description": "使用添加配置链接功能粘贴订阅 URL，填写备注并保存，确认出现节点。支持 Clash、V2Ray 等多种格式，但 Clash Meta 配置仅部分兼容，优先使用服务方标注适用于 Karing 的订阅。",
+            "title": "添加订阅配置",
+            "description": "复制服务方提供的订阅链接后打开 Hiddify，在首页点击顶部「+」按钮打开添加面板：点击「Clipboard（剪贴板）」可直接读取已复制链接，也可选择「Manually（手动）」填写备注与 URL 添加，或使用扫码、本地文件导入。成功后首页顶部会显示配置卡片。",
             "pencilTip": "推荐使用多数机场都支持的一键添加订阅，或者扫描二维码添加订阅的方式。机场往往也会提供比较详细的教程。"
           },
           {
             "stepNumber": 3,
-            "title": "选择节点",
-            "description": "在节点选择界面选择服务方推荐的节点；如果进行延迟测试，选一个有响应的节点先试用。测试结果不等于网页一定能打开。"
+            "title": "启动并允许 VPN",
+            "description": "先停用其他正在运行的 VPN 应用，再点击首页中央连接按钮（Tap to connect）。首次连接时 iOS 会提示 Hiddify 请求添加 VPN 配置，点击「允许」并完成系统密码或面容验证。连接成功后按钮变为绿色并显示已连接与延迟。"
           },
           {
             "stepNumber": 4,
-            "title": "启动并允许 VPN",
-            "description": "打开主页连接开关，首次按 iOS 提示允许添加 VPN 配置，并完成系统认证。先停止其他 VPN，以免互相影响。"
+            "title": "选择或切换节点",
+            "description": "默认通常使用「Auto（自动）」策略，自动测速并选用延迟最低的节点。如需指定线路，点击连接按钮下方的当前代理卡片进入「Proxies（代理）」列表手动点选，或点击右下角闪电图标重新测速。"
           },
           {
             "stepNumber": 5,
             "title": "浏览器验证与关闭",
-            "description": "打开 Safari，分别访问日常网站和需要代理的网站。能正常加载后再使用其他应用；用完关闭 Karing 的连接开关，确认系统 VPN 状态已断开。"
+            "description": "打开 Safari 分别访问国内常用网站与需要代理的网站，确认都能正常加载后再使用其他应用。用完返回 Hiddify 首页再次点击连接按钮停止连接，并确认系统 VPN 状态已断开。"
           }
         ],
         "advancedRules": [
-          "更新订阅：在配置管理中更新已有订阅，确认节点列表刷新后重新选择节点。",
-          "备份配置：使用 ZIP 导出功能保存副本，需要恢复时再导入；备份含节点凭据，请妥善保管。",
-          "同步配置：需要多设备使用时，在同步功能中选择 iCloud 或自己的 WebDAV 服务，确认账户和访问权限后再同步。"
+          "更新与切换订阅：点击首页配置卡片左侧的双箭头刷新按钮即可更新节点列表；点击配置卡片本身可在多个已添加的订阅之间切换或管理。",
+          "服务模式设置：在首页底部打开「Quick settings（快捷设置）」，可切换 VPN 模式（默认，接管设备流量）或仅本地代理模式，也可按需开启局域网连接共享。",
+          "备份与分享配置：在配置列表中点击配置左侧的三点菜单，可生成二维码或复制订阅链接以便在其他设备导入；链接含节点凭据，请妥善保管。"
         ],
         "faq": [
           {
-            "question": "订阅导入失败怎么办？",
-            "answer": "检查 URL 是否完整、订阅是否有效，并请服务方提供 Karing 兼容格式。Clash Meta 的部分配置无法直接使用；不要把错误页面当配置反复导入。"
+            "question": "导入订阅时提示 Invalid URL 或添加失败怎么办？",
+            "answer": "检查订阅链接是否复制完整，优先使用 https:// 开头的地址并确认订阅未过期；若服务方提供用户面板网页链接，可先在浏览器打开再通过页面入口一键导入或复制配置链接。不要将错误网页当成订阅反复导入。"
           },
           {
             "question": "已连接但 Safari 打不开网页怎么办？",
-            "answer": "先断开 VPN 确认原网络正常，再更新订阅、换节点并重连。若只有个别网站异常，检查路由规则；求助时提供错误提示，但隐藏订阅链接、密码和令牌。"
+            "answer": "先断开连接确认本地网络正常，再点击配置卡片上的刷新按钮更新订阅，或进入 Proxies 页面更换其他节点后重连。求助排查时请提供报错提示，但隐藏订阅链接与账号密钥。"
           }
         ]
       },
@@ -2122,7 +2124,7 @@
       "shadowrocket",
       "clash-ios",
       "sing-box-ios",
-      "karing"
+      "hiddify"
     ],
     "macos": [
       "clash-verge-rev-mac",
@@ -2155,7 +2157,7 @@
       "shadowrocket",
       "clash-ios",
       "sing-box-ios",
-      "karing"
+      "hiddify"
     ],
     "macos": [
       "clash-verge-rev-mac",

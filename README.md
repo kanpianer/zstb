@@ -24,7 +24,7 @@
 
 | 系统 | 收录软件 |
 | :--- | :--- |
-| **iOS** | Shadowrocket、Clash、Sing-box、Karing |
+| **iOS** | Shadowrocket、Clash、Sing-box、Hiddify |
 | **macOS** | Clash Verge Rev、Clash、Clash Party、Sing-box |
 | **Android** | v2rayNG、FlClash、Clash Meta、Sing-box |
 | **Windows** | v2rayN、Clash Verge Rev、Clash Party、Sing-box |

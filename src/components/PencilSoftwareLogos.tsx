@@ -373,10 +373,10 @@ export const PencilQuantumultXLogo: React.FC<PencilSoftwareLogoProps> = ({
 };
 
 /**
- * 4. Karing (iOS / 跨平台通用) 铅笔手绘 Logo
- * 参考官方 App 图标精准重绘：标志性圆角方盘徽章底座、两条相互穿插咬合的平行链环 (Link)、内部核心数据胶囊与建筑素描排线
+ * 4. Hiddify (iOS / 跨平台通用) 铅笔手绘 Logo
+ * 参考官方 App 图标重绘：圆角方盘徽章底座、标志性几何切角 "hi" 图形与素描排线
  */
-export const PencilKaringLogo: React.FC<PencilSoftwareLogoProps> = ({
+export const PencilHiddifyLogo: React.FC<PencilSoftwareLogoProps> = ({
   className = 'w-6 h-6',
   size,
   ...props
@@ -395,7 +395,7 @@ export const PencilKaringLogo: React.FC<PencilSoftwareLogoProps> = ({
       stroke="currentColor"
       {...props}
     >
-      {/* 1. 手绘圆角方形 App 图标底盘 (带圆角和素描复线) */}
+      {/* 1. 手绘圆角方形 App 图标底盘 */}
       <rect
         x="7"
         y="7"
@@ -421,100 +421,100 @@ export const PencilKaringLogo: React.FC<PencilSoftwareLogoProps> = ({
         opacity="0.35"
       />
 
-      {/* 2. 四角与边缘素描阴影排线 (烘托手绘图标立体质感) */}
+      {/* 2. 四角素描阴影排线 */}
       <g strokeWidth="0.8" strokeLinecap="round" opacity="0.25">
         <line x1="12" y1="17" x2="17" y2="12" />
         <line x1="14" y1="21" x2="21" y2="14" />
         <line x1="47" y1="12" x2="52" y2="17" />
         <line x1="43" y1="14" x2="50" y2="21" />
         <line x1="12" y1="47" x2="17" y2="52" />
-        <line x1="14" y1="43" x2="21" y2="50" />
         <line x1="47" y1="52" x2="52" y2="47" />
-        <line x1="43" y1="50" x2="50" y2="43" />
       </g>
 
-      {/* 3. Karing 标志性互锁链环 (Interlocking Link) */}
-      {/* 左环主干 (从底部水平开口端，绕过左侧大圆弧，经顶部横梁向右下弯折互锁) */}
+      {/* 3. Hiddify 标志性 "h" 几何切角主体 */}
       <path
-        d="M 23.5 39.5 
-           L 19 39.5 
-           A 7.5 7.5 0 0 1 19 24.5 
-           L 28.5 24.5 
-           C 32.5 24.5, 35.5 27, 35.5 31 
-           C 35.5 35, 33 37, 30 37"
-        strokeWidth="2.5"
+        d="M 15 36.8
+           L 23.2 32.1
+           Q 24 31.7 24 32.8
+           L 24 40.5
+           Q 24 41.3 24.8 41.3
+           L 26.7 41.3
+           Q 27.5 41.3 27.5 40.5
+           L 27.5 29.1
+           L 35.6 24.2
+           Q 36.5 23.7 36.5 24.8
+           L 36.5 46.3
+           Q 36.5 47.5 35.3 47.5
+           L 28.7 47.5
+           Q 27.5 47.5 27.5 46.3
+           L 27.5 44.6
+           Q 27.5 43.8 26.7 43.8
+           L 24.8 43.8
+           Q 24 43.8 24 44.6
+           L 24 46.3
+           Q 24 47.5 22.8 47.5
+           L 16.2 47.5
+           Q 15 47.5 15 46.3 Z"
+        strokeWidth="2.1"
         strokeLinecap="round"
         strokeLinejoin="round"
-      />
-      {/* 左环手绘草图复线 */}
-      <path
-        d="M 23 40.5 L 19 40.5 A 8.5 8.5 0 0 1 19 23.5 L 28.5 23.5 C 33 23.5, 36.5 26.5, 36.5 31"
-        strokeWidth="0.8"
-        strokeLinecap="round"
-        opacity="0.35"
-      />
-
-      {/* 右环主干 (180度严格旋转对称：从顶部水平开口端，绕过右侧大圆弧，经底部横梁向左上弯折互锁) */}
-      <path
-        d="M 40.5 24.5 
-           L 45 24.5 
-           A 7.5 7.5 0 0 1 45 39.5 
-           L 35.5 39.5 
-           C 31.5 39.5, 28.5 37, 28.5 33 
-           C 28.5 29, 31 27, 34 27"
-        strokeWidth="2.5"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-      {/* 右环手绘草图复线 */}
-      <path
-        d="M 41 23.5 L 45 23.5 A 8.5 8.5 0 0 1 45 40.5 L 35.5 40.5 C 31 40.5, 27.5 37.5, 27.5 33"
-        strokeWidth="0.8"
-        strokeLinecap="round"
-        opacity="0.35"
-      />
-
-      {/* 4. 双环中央核心数据胶囊 (Capsule / Pill) */}
-      <rect
-        x="17.5"
-        y="30.5"
-        width="6.5"
-        height="3"
-        rx="1.5"
-        strokeWidth="1.8"
-        strokeLinecap="round"
         fill="currentColor"
-        fillOpacity="0.12"
+        fillOpacity="0.1"
       />
+      {/* 主体手绘复线 */}
+      <path
+        d="M 16 35.6 L 23.2 31.3 M 28.5 28.2 L 35.6 23.5"
+        strokeWidth="0.8"
+        strokeLinecap="round"
+        opacity="0.35"
+      />
+
+      {/* 4. 右侧 "i" 几何竖柱 */}
       <rect
         x="40"
-        y="30.5"
-        width="6.5"
-        height="3"
-        rx="1.5"
-        strokeWidth="1.8"
+        y="27.8"
+        width="9"
+        height="19.7"
+        rx="1.8"
+        strokeWidth="2.1"
         strokeLinecap="round"
+        strokeLinejoin="round"
         fill="currentColor"
-        fillOpacity="0.12"
+        fillOpacity="0.1"
       />
 
-      {/* 5. 互锁与圆弧处的素描质感排线 */}
-      <g strokeWidth="0.8" strokeLinecap="round" opacity="0.4">
-        {/* 左环圆弧内排线 */}
-        <line x1="14" y1="29" x2="16" y2="31" />
-        <line x1="14" y1="33" x2="16" y2="35" />
-        {/* 右环圆弧内排线 */}
-        <line x1="48" y1="29" x2="50" y2="31" />
-        <line x1="48" y1="33" x2="50" y2="35" />
-        {/* 中央互锁咬合阴影排线 (增强层叠进深感) */}
-        <line x1="30" y1="29.5" x2="33" y2="32.5" />
-        <line x1="31" y1="31.5" x2="34" y2="34.5" />
+      {/* 5. 右上方 "i" 斜切顶块 */}
+      <path
+        d="M 40 21.4
+           L 47.9 16.8
+           Q 49 16.2 49 17.5
+           L 49 24.4
+           Q 49 25.6 47.8 25.6
+           L 41.2 25.6
+           Q 40 25.6 40 24.4 Z"
+        strokeWidth="2.1"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        fill="currentColor"
+        fillOpacity="0.14"
+      />
+
+      {/* 6. 柱体内部铅笔排线阴影 */}
+      <g strokeWidth="0.85" strokeLinecap="round" opacity="0.35">
+        <line x1="17.5" y1="39.5" x2="21.5" y2="37" />
+        <line x1="17.5" y1="43.5" x2="21.5" y2="41" />
+        <line x1="30" y1="32.5" x2="34" y2="30" />
+        <line x1="30" y1="36.5" x2="34" y2="34" />
+        <line x1="30" y1="40.5" x2="34" y2="38" />
+        <line x1="42.5" y1="32.5" x2="46.5" y2="30" />
+        <line x1="42.5" y1="37" x2="46.5" y2="34.5" />
+        <line x1="42.5" y1="41.5" x2="46.5" y2="39" />
       </g>
     </svg>
   );
 };
 
-export const PencilLoonLogo = PencilKaringLogo;
+export const PencilLoonLogo = PencilHiddifyLogo;
 
 /**
  * 5. Clash Verge Rev (Mac / Win / Linux) 铅笔手绘 Logo
@@ -1840,9 +1840,9 @@ export const PencilSoftwareLogo: React.FC<{
     case 'quantumult-x':
       return <PencilQuantumultXLogo className={className} size={size} {...props} />;
     
-    case 'karing':
+    case 'hiddify':
     case 'loon':
-      return <PencilKaringLogo className={className} size={size} {...props} />;
+      return <PencilHiddifyLogo className={className} size={size} {...props} />;
     
     // Clash Verge Rev (macOS / Windows / Linux 全平台保持完全一致)
     case 'clash-verge-rev-mac':
