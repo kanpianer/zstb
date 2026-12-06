@@ -10,11 +10,11 @@ export const clashVergeRevWin: SoftwareTool = {
   "description": "Clash Verge Rev 是基于 Tauri 的 Mihomo 桌面客户端，延续 Clash Verge 项目；官方仓库仍有发布活动。",
   "iconName": "Monitor",
   "badgeText": "Mihomo 桌面客户端",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-07",
   "isOpenSource": true,
   "license": "GPL-3.0（详见项目许可证）",
   "releasedAt": "2023-11-22",
-  "latestVersion": "v2.5.10（2026-11-13 核查；以官方发布页为准）",
+  "latestVersion": "v2.5.10（2026-12-07 核查；以官方发布页为准）",
   "updatePath": "src/data/tutorials/windows/clash-verge-rev-win.ts",
   "githubRepo": "https://github.com/clash-verge-rev/clash-verge-rev",
   "officialSite": "https://www.clashverge.dev",
@@ -76,10 +76,9 @@ export const clashVergeRevWin: SoftwareTool = {
       }
     ],
     "advancedRules": [
-      "订阅更新：在订阅页面更新当前配置，服务方更换节点后重新检查选择的节点是否可用。",
-      "代理模式：日常使用规则模式；排查网站时可临时切换全局并选择节点，测试后切回规则模式。",
-      "TUN 模式：应用不遵循系统代理时再尝试，按官方说明安装或检查服务模式并批准必要权限；断网时先关闭 TUN。",
-      "开机启动：确认连接稳定后再按需开启；检查是否同时自动开启系统代理，不需要常驻时关闭。"
+      "代理模式与订阅更新：日常保持「规则（Rule）」模式，仅排查时临时切换全局；节点变化时在「订阅」页更新配置并重选可用节点。",
+      "TUN 模式（服务模式）：应用或终端不遵循系统代理时，先在设置中安装并启用服务模式再打开 TUN；出现断网先关闭 TUN 并检查其他 VPN。",
+      "开机自启与静默启动：确认稳定后在设置中开启开机自启；检查是否自动开启系统代理，避免多个代理软件同时开机启动冲突。"
     ],
     "faq": [
       {
@@ -89,6 +88,10 @@ export const clashVergeRevWin: SoftwareTool = {
       {
         "question": "退出后无法联网怎么办？",
         "answer": "重新打开软件并关闭系统代理和 TUN，再检查 Windows 是否残留本次使用的手动代理设置。"
+      },
+      {
+        "question": "开启系统代理后部分应用或终端仍直连怎么办？",
+        "answer": "部分程序不读取 Windows 系统代理。可在程序内单独配置本地混合代理端口，或安装服务模式后按需开启 TUN。"
       }
     ]
   },

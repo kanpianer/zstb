@@ -10,11 +10,11 @@ export const clashVergeRevMac: SoftwareTool = {
   "description": "Clash Verge Rev 是基于 Tauri 的 Mihomo 桌面客户端，延续 Clash Verge 项目；官方仓库仍有发布活动。",
   "iconName": "Laptop",
   "badgeText": "Mihomo 客户端",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-07",
   "isOpenSource": true,
   "license": "GPL-3.0（详见项目许可证）",
   "releasedAt": "2023-11-22",
-  "latestVersion": "v2.5.10（2026-11-13 核查；以官方发布页为准）",
+  "latestVersion": "v2.5.10（2026-12-07 核查；以官方发布页为准）",
   "updatePath": "src/data/tutorials/macos/clash-verge-rev-mac.ts",
   "githubRepo": "https://github.com/clash-verge-rev/clash-verge-rev",
   "officialSite": "https://www.clashverge.dev",
@@ -76,10 +76,9 @@ export const clashVergeRevMac: SoftwareTool = {
       }
     ],
     "advancedRules": [
-      "订阅更新：节点失效时在订阅管理中更新配置，再测试和选择节点；更新后确认当前配置没有选错。",
-      "代理模式：日常使用规则模式；全局模式可临时用于排查，测试结束后切回规则模式。",
-      "TUN 接管：遇到不遵循系统代理的应用时，再按官方说明安装或检查服务模式并启用 TUN；按提示授权，断网先关闭并排查其他 VPN。",
-      "开机启动：确认连接稳定后，再在设置中开启开机启动；重启后检查系统代理状态，避免同时启动多个代理客户端。"
+      "代理模式与订阅更新：日常保持「规则（Rule）」模式，仅排查时临时切换「全局」；节点失效时在「订阅」页更新配置并重选节点。",
+      "TUN 虚拟网卡接管：当终端、开发工具或桌面应用不遵循系统代理时，按官方说明安装服务模式并开启 TUN；按提示授权，断网先关闭 TUN 并排查其他 VPN。",
+      "开机自启与静默启动：确认连接稳定后在「设置」中开启开机自启；重启后检查系统代理是否已按需开启，避免同时运行多个代理客户端。"
     ],
     "faq": [
       {
@@ -89,6 +88,10 @@ export const clashVergeRevMac: SoftwareTool = {
       {
         "question": "TUN 启动失败怎么办？",
         "answer": "先关闭 TUN 保持基本上网，再检查服务模式是否安装、系统授权是否完成及是否有其他 VPN 冲突。根据内核和服务日志排查，不要反复盲目授权。"
+      },
+      {
+        "question": "退出客户端后浏览器无法上网怎么办？",
+        "answer": "重新打开客户端关闭系统代理和 TUN 再退出；若仍异常，打开 macOS「系统设置 → 网络 → 代理」检查并关闭残留的手动代理配置。"
       }
     ]
   },

@@ -10,12 +10,12 @@ export const clashIos: SoftwareTool = {
   description: '本文介绍 ProjectClash 的 Clash - Rule Based Proxy（App Store ID 6794257189）。它可导入 Clash / mihomo 配置、选择节点并按规则连接，需自行准备代理服务。',
   iconName: 'Zap',
   badgeText: '规则分流代理',
-  updatedAt: '2026-11-13',
+  updatedAt: '2026-12-07',
   isOpenSource: true,
   license: 'GPL-3.0（客户端仓库；依赖许可分别适用）',
-  price: '美国 App Store：免费（2026-11-13 核查）',
+  price: '美国 App Store：免费（2026-12-07 核查）',
   releasedAt: '2026-08-20',
-  latestVersion: '1.0.14（美国商店 API；2026-11-07 发布）',
+  latestVersion: '1.0.19（美国商店 API；2026-11-27 发布）',
   updatePath: 'src/data/tutorials/ios/clash-ios.ts',
   officialSite: 'https://clash.md/platforms/ios',
   githubRepo: 'https://github.com/ProjectClash/Clash-Client',
@@ -64,9 +64,9 @@ export const clashIos: SoftwareTool = {
       }
     ],
     "advancedRules": [
-      "切换配置：在 Profile Center / Profiles 中选择另一份已导入配置，再检查其策略组选中了哪个节点。",
-      "自动选节点：如果配置提供自动选择组，可在 Proxies / Nodes 中选用它，再通过常用网站验证效果；没有该组时仍手动选节点。",
-      "规则分流：日常选择 Rule 模式并检查当前策略组；若某网站连接异常，先恢复原配置对比，避免一次修改多项规则。"
+      "运行模式切换：日常使用「Rule（规则）」模式按配置自动分流；临时排查单个网站连通性时可切至「Global（全局）」，测试结束后切回 Rule。",
+      "自动测速选组：如果配置提供自动选择（URL-Test）策略组，可在「代理 / 节点」中选用它，由客户端自动挑选低延迟线路；没有该分组时手动选节点。",
+      "配置更新与切换：在「配置中心（Profile Center）」中更新订阅或切换多份已导入配置，更新或切换后需重新确认策略组选中的节点。"
     ],
     "faq": [
       {
@@ -76,6 +76,10 @@ export const clashIos: SoftwareTool = {
       {
         "question": "连接后网页打不开怎么办？",
         "answer": "先断开 VPN 确认原网络可用，再检查当前配置、换节点并重连。只有部分网站失败时检查 Rule 模式的规则和策略组；求助前隐藏配置里的密码与订阅令牌。"
+      },
+      {
+        "question": "开启后国内网站或应用也变慢怎么办？",
+        "answer": "检查「代理」页是否误选为 Global 全局模式或配置缺少国内直连规则；请切回 Rule 模式并确认对应策略组未误选为全局代理。"
       }
     ]
   },

@@ -5,11 +5,11 @@ export const singBoxWin: SoftwareTool = {
   "shortName": "sing-box",
   "iconName": "Box",
   "badgeText": "官方核心客户端",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-07",
   "isOpenSource": true,
   "license": "GPL-3.0-or-later（核心另有名称/关联声明限制；以各仓库 LICENSE 为准）",
   "releasedAt": "2022-08-26",
-  "latestVersion": "1.14.4（GitHub release，2026-10-24 发布）",
+  "latestVersion": "1.14.8（GitHub release，2026-12-06 发布）",
   "releasesUrl": "https://github.com/SagerNet/sing-box/releases",
   "officialSite": "https://sing-box.sagernet.org",
   "id": "sing-box-win",
@@ -85,10 +85,9 @@ export const singBoxWin: SoftwareTool = {
       }
     ],
     "advancedRules": [
-      "更新配置：先备份当前可用配置，再保存服务方的新配置；校验通过后停止旧进程并重新运行。",
-      "本地端口：端口被占用时，请服务方协助修改 mixed 入站端口，并同步修改 Windows 手动代理中的端口。仅本机使用时保持监听 127.0.0.1。",
-      "分流设置：需要某些网站直连时，请服务方在完整配置中调整路由规则，校验后重启，不要直接套用其他客户端的规则。",
-      "TUN 模式：只有需要接管不遵循系统代理的应用时再尝试；使用服务方提供的 TUN 完整配置，并在管理员 PowerShell 中运行，停止后检查网络恢复。"
+      "配置更新与校验：替换新配置前先备份旧 `config.json`，每次修改或更新后先执行 `.\\sing-box.exe check -c .\\config.json` 校验通过再重启。",
+      "本地端口与监听设置：端口被占用时，请服务方调整 mixed 入站端口并同步修改 Windows 手动代理端口；仅本机使用保持监听 `127.0.0.1`。",
+      "TUN 模式（管理员权限）：需要接管不遵循系统代理的程序时，改用服务方提供的 TUN 完整配置并在管理员 PowerShell 中运行，停止后确认网络恢复。"
     ],
     "faq": [
       {

@@ -10,11 +10,11 @@ export const clashMetaAndroid: SoftwareTool = {
   description: 'ClashMetaForAndroid（简称 CMFA）是运行在 Android 上的开源规则代理工具，基于开源 Mihomo（Clash.Meta）内核开发，支持多种现代化代理协议、分应用代理及订阅配置。',
   iconName: 'Smartphone',
   badgeText: 'Mihomo 规则代理',
-  updatedAt: '2026-11-13',
+  updatedAt: '2026-12-07',
   isOpenSource: true,
   license: 'GPL-3.0',
   releasedAt: '2022-06-07',
-  latestVersion: 'v2.11.37（2026-11-13 核查；以官方发布页为准）',
+  latestVersion: 'v2.11.37（2026-12-07 核查；以官方发布页为准）',
   updatePath: 'src/data/tutorials/android/clash-meta-android.ts',
   githubRepo: 'https://github.com/MetaCubeX/ClashMetaForAndroid',
   officialSite: 'https://github.com/MetaCubeX/ClashMetaForAndroid',
@@ -77,8 +77,8 @@ export const clashMetaAndroid: SoftwareTool = {
     ],
     advancedRules: [
       '定时更新订阅：在「配置」列表中点击订阅旁边的菜单，可手动刷新节点，或设置自动定时更新周期。',
-      '分应用代理：在「设置」-「网络」-「分应用代理」中启用该功能，可选择只允许特定应用走代理（绕过国内应用）。',
-      '切换内核功能：在「设置」中可按需开启 TUN 模式或 DNS 覆写，日常使用默认配置即可满足需求。'
+      '分应用代理（访问控制）：在「设置」-「网络」-「分应用代理」中启用该功能，可设置仅允许指定应用走代理，或绕过国内常用应用。',
+      '运行模式与配置覆写：日常保持「规则」模式；如需调整 DNS 或分流规则，可在「设置 → 覆写」中按需配置，异常时关闭覆写即可恢复默认。'
     ],
     faq: [
       {
@@ -88,6 +88,10 @@ export const clashMetaAndroid: SoftwareTool = {
       {
         question: '导入订阅时提示解析失败或下载超时？',
         answer: '确认填写的链接格式为标准的 Clash / Mihomo 订阅（通常为 YAML 格式），而非网页登录链接或单节点二维码链接。网络不稳定时可切换至移动数据网络后重试。'
+      },
+      {
+        question: '开启代理后国内应用打不开或变慢怎么办？',
+        answer: '检查「代理」页面是否误切为全局（Global）模式，或未在分应用代理中排除国内应用；切回「规则」模式或按需开启分应用绕过即可。'
       }
     ]
   },

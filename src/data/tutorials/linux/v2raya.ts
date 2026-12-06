@@ -10,11 +10,11 @@ export const v2raya: SoftwareTool = {
   description: 'v2rayA 在 Linux 后台运行，通过浏览器管理订阅、选择节点和连接。先完成本机浏览器代理，再按需开启更多功能；需要自行准备节点服务。',
   iconName: 'Globe',
   badgeText: 'Web 管理透明代理',
-  updatedAt: '2026-11-13',
+  updatedAt: '2026-12-07',
   isOpenSource: true,
   license: 'AGPL-3.0-only；配套内核为 MPL-2.0',
   releasedAt: '2019-11-01',
-  latestVersion: 'v2.5.15（2026-11-13 核查）',
+  latestVersion: 'v2.5.17（2026-12-07 核查）',
   updatePath: 'src/data/tutorials/linux/v2raya.ts',
   githubRepo: 'https://github.com/v2rayA/v2rayA',
   officialSite: 'https://github.com/v2rayA/v2rayA#readme',
@@ -66,10 +66,9 @@ export const v2raya: SoftwareTool = {
       }
     ],
     "advancedRules": [
-      "更新或更换节点：在管理页面更新订阅，再选择其他节点并连接；速度慢时先换节点，不用急着修改底层参数。",
-      "按规则分流：需要部分网站直连时，先在面板选择合适的路由规则，再让浏览器使用应用规则的 HTTP 端口（默认 20172）。端口以当前设置为准。",
-      "让更多应用走代理：浏览器验证成功后，再考虑面板中的透明代理。它需要额外的系统权限和网络组件，按[官方说明](https://github.com/v2rayA/v2rayA#readme)选择模式；异常时先关闭透明代理。",
-      "开机启动服务：确认能正常使用后，可运行 `sudo systemctl enable v2raya`。不需要时用 `sudo systemctl disable v2raya` 取消；启动服务不等于所有应用自动走代理。"
+      "透明代理与分流规则：浏览器验证通过后，可在右上角「设置」中按需开启透明代理（如 redirect / tproxy / tun）并启用大陆白名单等规则分流模式；异常时先关闭透明代理。",
+      "更新订阅与规则端口：在管理页面更新订阅并重新选点；不开启透明代理时，可让浏览器连接带分流规则的 HTTP 端口（默认 20172，以实际设置为准）。",
+      "开机自启与访问控制：确认稳定后运行 `sudo systemctl enable v2raya` 设开机自启；保持监听 `127.0.0.1:2017` 或受防火墙保护的内网地址，勿向公网开放管理界面。"
     ],
     "faq": [
       {

@@ -10,11 +10,11 @@ export const clashPartyMac: SoftwareTool = {
   "description": "Clash Party 是原 Mihomo Party 更名后的桌面代理客户端，使用 Electron 与 Mihomo 系列内核；当前官方仓库和发布页仍有活动。",
   "iconName": "Sparkles",
   "badgeText": "Mihomo 桌面客户端",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-07",
   "isOpenSource": true,
   "license": "GPL-3.0（详见项目许可证）",
   "releasedAt": "2024-08-13",
-  "latestVersion": "v2.0.4（2026-11-13 核查；以官方发布页为准）",
+  "latestVersion": "v2.0.5（2026-12-07 核查；以官方发布页为准）",
   "updatePath": "src/data/tutorials/macos/clash-party-mac.ts",
   "githubRepo": "https://github.com/mihomo-party-org/clash-party",
   "officialSite": "https://clashparty.org",
@@ -51,7 +51,7 @@ export const clashPartyMac: SoftwareTool = {
       {
         "stepNumber": 1,
         "title": "从官方渠道下载安装",
-        "description": "从官方发布页下载 macOS 安装包：Apple Silicon 选 arm64，Intel 选 x64。当前 v2.0.4 提供 PKG，双击并按系统安装器完成安装，然后打开应用；涉及系统辅助程序（Helper）时仅对可信官方安装包授权。"
+        "description": "从官方发布页下载 macOS 安装包：Apple Silicon 选 arm64，Intel 选 x64。官方当前发布页提供 PKG 安装包，双击并按系统安装器完成安装后打开应用；涉及系统辅助程序（Helper）时仅对可信官方安装包授权。"
       },
       {
         "stepNumber": 2,
@@ -76,10 +76,9 @@ export const clashPartyMac: SoftwareTool = {
       }
     ],
     "advancedRules": [
-      "订阅更新：节点失效时先在订阅管理中更新，再重新选择可用节点；不要把订阅链接发到公共转换站。",
-      "代理模式：日常使用规则模式；临时切换全局模式排查问题后，记得切回规则模式。",
-      "TUN 接管：仅在目标应用不遵循系统代理时按需启用，并按 macOS 提示授权 Helper；断网先关闭 TUN，检查是否与其他 VPN 冲突。",
-      "配置备份：使用覆写或 WebDAV 前先备份；备份可能含订阅凭据，只保存到可信且权限受控的位置。"
+      "代理模式与订阅更新：日常使用规则模式，仅排查时临时切换全局；节点失效时在订阅管理中更新配置并重新选择可用节点。",
+      "TUN 接管设置：仅在目标应用不遵循系统代理时按需启用 TUN，并按 macOS 提示授权 Helper；断网先关闭 TUN 并检查是否与其他 VPN 冲突。",
+      "配置覆写与备份：使用规则/DNS 覆写或 WebDAV 同步前先导出本地备份；备份含订阅凭据，只保存到可信且权限受控的位置。"
     ],
     "faq": [
       {
@@ -89,6 +88,10 @@ export const clashPartyMac: SoftwareTool = {
       {
         "question": "浏览器可用，其他应用却连不上？",
         "answer": "该应用可能不遵循系统代理，可按需尝试 TUN。TUN 需要系统权限；启用后断网则先关闭，并检查其他 VPN 和日志。"
+      },
+      {
+        "question": "退出客户端后浏览器无法上网怎么办？",
+        "answer": "重新打开 Clash Party 关闭系统代理与 TUN 再退出；若仍异常，请在 macOS「系统设置 → 网络 → 代理」中关闭残留的手动代理。"
       }
     ]
   },

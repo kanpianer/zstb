@@ -10,7 +10,7 @@ export const vpsNodes: SoftwareTool = {
   description: '通过 [不想搭梯](https://bxdt.sld.tw)（Web SSH）连接 VPS，按需选择下面一套教程即可。两套脚本建议分别在干净系统上安装，不要在同一台 VPS 上叠加运行。',
   iconName: 'Server',
   badgeText: 'VPS 图文教程',
-  updatedAt: '2026-11-13',
+  updatedAt: '2026-12-07',
   isOpenSource: true,
   license: '各项目许可证见源码仓库',
   releasedAt: '未核实',
@@ -74,8 +74,9 @@ export const vpsNodes: SoftwareTool = {
       },
     ],
     advancedRules: [
-      '节点链接、二维码、UUID 和密钥等同于访问凭据，不要公开分享。截图二维码为随机示意，不能导入节点；请使用自己安装后生成的链接或二维码。',
-      '一键脚本会以 root 权限修改系统，执行前核对仓库与命令；已有业务的服务器请先备份。使用时遵守当地法律及服务商条款。',
+      '节点凭据与链接保护：节点链接、二维码、UUID 和密钥等同于访问凭据，不要公开分享。截图二维码为随机示意，不能导入节点；请使用自己安装后生成的链接或二维码。',
+      '系统备份与脚本管理：一键脚本会以 root 权限修改系统，已有业务的服务器请先做快照备份；使用八合一脚本安装后可通过 `vasma` 菜单管理节点、证书与端口。',
+      '防火墙与端口安全：仅放行 SSH 和节点实际使用的端口（Hysteria2 需放行 UDP），避免直接关闭系统防火墙或云安全组；遵守当地法律及服务商条款。',
     ],
     faq: [
       {
@@ -85,6 +86,10 @@ export const vpsNodes: SoftwareTool = {
       {
         question: '手机能用，软路由不能用怎么办？',
         answer: '确认软路由的代理内核支持该协议，且配置已保存并启用。可先重启路由器，通常能解决配置未生效的问题；若仍无法使用，再检查内核版本、DNS 和 UDP 连通性。',
+      },
+      {
+        question: '八合一脚本申请 Let’s Encrypt 证书失败怎么办？',
+        answer: '先确认域名已添加正确的 A / AAAA 记录并已生效、未开启 CDN 橙云代理，且 80/443 端口未被其他程序占用或被防火墙拦截；端口受限时可改用脚本支持的 DNS 验证。',
       },
     ],
   },

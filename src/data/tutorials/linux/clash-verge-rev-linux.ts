@@ -10,11 +10,11 @@ export const clashVergeRevLinux: SoftwareTool = {
   "description": "Clash Verge Rev 是使用 Mihomo 内核的图形代理客户端。导入兼容订阅、选择节点并开启系统代理后，即可用浏览器验证连接；软件不含节点服务。",
   "iconName": "Terminal",
   "badgeText": "Mihomo 桌面客户端",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-07",
   "isOpenSource": true,
   "license": "GPL-3.0（详见项目许可证）",
   "releasedAt": "2023-11-22",
-  "latestVersion": "v2.5.10（2026-11-13 核查；以官方发布页为准）",
+  "latestVersion": "v2.5.10（2026-12-07 核查；以官方发布页为准）",
   "updatePath": "src/data/tutorials/linux/clash-verge-rev-linux.ts",
   "githubRepo": "https://github.com/clash-verge-rev/clash-verge-rev",
   "officialSite": "https://www.clashverge.dev",
@@ -78,10 +78,9 @@ export const clashVergeRevLinux: SoftwareTool = {
       }
     ],
     "advancedRules": [
-      "更新订阅：节点变少或不可用时，到“订阅”页面更新当前订阅，完成后重新选择节点。",
-      "切换节点：在“代理”页面测试延迟并换节点；日常保持“规则”模式，哪些网站直连由订阅规则决定。",
-      "让更多应用使用代理：只有浏览器可用、其他应用不行时，再按[官方快速入门](https://www.clashverge.dev/guide/quickstart.html)安装服务并尝试 TUN。需要管理员授权，出问题先关闭 TUN。",
-      "开机启动：确认连接稳定后，再在设置中开启开机启动；重启后检查系统代理是否开启，不要同时自动启动多个代理客户端。"
+      "代理模式与订阅更新：日常保持“规则”模式，在“订阅”页面更新配置后于“代理”页面重新测速选点。",
+      "TUN 虚拟网卡接管：浏览器可用但终端、Docker 等应用不走系统代理时，按[官方快速入门](https://www.clashverge.dev/guide/quickstart.html)安装服务并开启 TUN（需管理员授权）；出问题先关闭 TUN。",
+      "开机自启设置：确认连接稳定后在设置中开启开机自启；重启后检查系统代理是否启用，避免同时启动多个代理客户端。"
     ],
     "faq": [
       {

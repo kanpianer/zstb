@@ -10,11 +10,11 @@ export const v2rayn: SoftwareTool = {
   description: 'v2rayN 是支持 Windows、Linux 和 macOS 的图形客户端，可管理 Xray、sing-box 等内核。本篇介绍 Windows 发布包、订阅导入、节点选择及系统代理；协议能否使用取决于客户端、所选内核与服务端配置的共同支持。',
   iconName: 'Monitor',
   badgeText: '多内核客户端',
-  updatedAt: '2026-11-13',
+  updatedAt: '2026-12-07',
   isOpenSource: true,
   license: 'GPL-3.0',
   releasedAt: '2019-07-30',
-  latestVersion: '7.25.6（2026-11-13 核查）',
+  latestVersion: '7.25.6（2026-12-07 核查）',
   updatePath: 'src/data/tutorials/windows/v2rayn.ts',
   githubRepo: 'https://github.com/2dust/v2rayN',
   officialSite: 'https://github.com/2dust/v2rayN/wiki',
@@ -65,14 +65,14 @@ export const v2rayn: SoftwareTool = {
       }
     ],
     advancedRules: [
-      '路由模式：日常先用绕过大陆；排查单个网站时可临时切换全局代理，测试后恢复。',
-      '订阅更新：服务方增加或更换节点后更新订阅，再检查活动服务器是否仍然可用。',
-      'TUN 模式：仅在应用不遵循系统代理时尝试，按官方说明配置权限、DNS 和路由，不需要时关闭。',
-      '局域网访问：只在需要给其他设备共享时开启，并限制防火墙访问范围，勿向公网开放。'
+      '路由模式与订阅更新：日常保持「绕过大陆」路由并定期更新订阅；排查单个网站时可临时切换全局路由，测试后恢复。',
+      'TUN 模式（虚拟网卡）：仅在游戏、终端等应用不遵循系统代理时开启 TUN 模式（需提升权限并正确配置路由），不用时关闭。',
+      '开机自启与局域网共享：确认稳定后再开启开机自启；仅在需要给同局域网设备共享代理时开启允许局域网连接，注意限制防火墙范围。'
     ],
     faq: [
       { question: '导入后没有节点怎么办？', answer: '检查订阅是否到期，重新更新，并向服务方确认提供的是 v2rayN 支持的订阅格式。' },
-      { question: '退出后无法联网怎么办？', answer: '重新打开软件并清除系统代理，或关闭 Windows 设置中残留的手动代理；用过 TUN 时也要关闭它。' }
+      { question: '退出后无法联网怎么办？', answer: '重新打开软件并清除系统代理，或关闭 Windows 设置中残留的手动代理；用过 TUN 时也要关闭它。' },
+      { question: '部分应用或终端不走代理怎么办？', answer: '系统代理只对遵循系统设置的浏览器和应用生效。可在对应应用内填入 v2rayN 本地代理端口，或按需开启 TUN 模式。' }
     ]
   },
   changelog: []

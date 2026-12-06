@@ -10,10 +10,10 @@ test('software guides keep a short start-to-finish path and optional common sett
   assert.equal(software.length, 20);
   for (const { id, tutorial } of software) {
     assert.ok(tutorial.steps.length >= 4 && tutorial.steps.length <= 5, id);
-    assert.ok(tutorial.advancedRules.length >= 3 && tutorial.advancedRules.length <= 4, id);
+    assert.equal(tutorial.advancedRules.length, 3, id);
     const lastStep = JSON.stringify(tutorial.steps.at(-1));
     assert.match(lastStep, /验证|测试|确认|检查/, `${id}: verify actual use`);
     assert.match(lastStep, /关闭|停止|退出|断开|恢复/, `${id}: explain how to stop`);
-    assert.ok(tutorial.faq.length >= 2, `${id}: offer basic troubleshooting`);
+    assert.equal(tutorial.faq.length, 3, `${id}: offer 3 common troubleshooting items`);
   }
 });

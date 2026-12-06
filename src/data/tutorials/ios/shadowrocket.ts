@@ -10,10 +10,10 @@ export const shadowrocket: SoftwareTool = {
   description: 'Shadowrocket 是 iPhone / iPad 上的规则型代理客户端，可导入兼容订阅并按规则连接。购买软件不包含节点或代理服务。',
   iconName: 'Rocket',
   badgeText: '轻量规则代理',
-  updatedAt: '2026-11-13',
+  updatedAt: '2026-12-07',
   isOpenSource: false,
   license: '专有软件',
-  price: '美国 App Store：US$2.99（2026-11-13）',
+  price: '美国 App Store：US$2.99（2026-12-07 核查）',
   releasedAt: '2015-04-14',
   latestVersion: '2.2.93（美国商店 API；2026-10-29 发布）',
   updatePath: 'src/data/tutorials/ios/shadowrocket.ts',
@@ -63,9 +63,9 @@ export const shadowrocket: SoftwareTool = {
       }
     ],
     "advancedRules": [
-      "更新节点：使用订阅更新功能获取最新节点；更新后检查所选线路，避免继续使用已删除的节点。",
-      "导入规则：需要分流时，从可信来源导入规则文件并选择使用，建议使用带分流规则的机场，或者自己手动添加分流规则，这样访问国内的 app 和网站时是直连，而不会 IP 绕到地球的另一边让国内 app 和网站变得很卡，甚至不能访问；修改前备份原配置，再用常用网站测试。",
-      "排查域名问题：在网页打不开时查看应用的 DNS 记录，记下失败域名并检查规则；分享记录前隐藏私人域名和访问记录。普通代理不需要开启 HTTPS 解密或安装根证书。"
+      "规则分流设置：日常建议保持「配置（Config）」模式，并使用带分流规则的订阅或导入可信规则（如 [Shadowrocket-ADBlock-Rules-Forever](https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever)），让国内网站与应用直连而不绕行；切换规则前先备份原配置。",
+      "订阅自动更新：在「设置 → 订阅」中开启「打开时更新」或定时后台更新，节点变更后自动同步；更新后检查当前所选线路是否仍可用。",
+      "按需连接（On Demand）：在「设置 → 按需连接」中按需配置 Wi-Fi / 蜂窝网络自动重连策略，减少锁屏或切换网络后的断连；排查网络异常时建议先关闭。"
     ],
     "faq": [
       {

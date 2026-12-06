@@ -10,10 +10,10 @@ export const hiddify: SoftwareTool = {
   description: 'Hiddify 是基于 sing-box 与 Xray 特性的免费开源无广告代理客户端，支持多种订阅格式与协议，使用前需自行准备服务方提供的订阅或节点。',
   iconName: 'Shield',
   badgeText: '多格式开源代理',
-  updatedAt: '2026-11-13',
+  updatedAt: '2026-12-07',
   isOpenSource: true,
   license: 'GPL-3.0（附 Hiddify 扩展条款，含非商用及名称/界面限制，见 LICENSE.md）',
-  price: '美国 App Store：免费（2026-12-01 核查）',
+  price: '美国 App Store：免费（2026-12-07 核查）',
   releasedAt: '2024-10-31',
   latestVersion: '5.9.15（美国商店 API；2026-11-25 发布）',
   updatePath: 'src/data/tutorials/ios/hiddify.ts',
@@ -80,9 +80,9 @@ export const hiddify: SoftwareTool = {
       },
     ],
     advancedRules: [
-      '更新与切换订阅：点击首页配置卡片左侧的双箭头刷新按钮即可更新节点列表；点击配置卡片本身可在多个已添加的订阅之间切换或管理。',
-      '服务模式设置：在首页底部打开「Quick settings（快捷设置）」，可切换 VPN 模式（默认，接管设备流量）或仅本地代理模式，也可按需开启局域网连接共享。',
-      '备份与分享配置：在配置列表中点击配置左侧的三点菜单，可生成二维码或复制订阅链接以便在其他设备导入；链接含节点凭据，请妥善保管。',
+      '订阅更新与切换：点击首页配置卡片左侧的双箭头刷新按钮即可更新节点列表；点击配置卡片本身可设置自动更新频率或在多份订阅间切换。',
+      '服务模式与局域网共享：在首页底部打开「Quick settings（快捷设置）」，可切换 VPN 模式（默认，接管整机流量）或仅本地代理模式，也可按需开启局域网连接共享。',
+      '地区分流规则设置：在设置中启用与所在地区匹配的绕过/分流规则（如中国大陆直连规则），避免国内应用和网站绕行代理；调整后重新连接生效。',
     ],
     faq: [
       {
@@ -92,6 +92,10 @@ export const hiddify: SoftwareTool = {
       {
         question: '已连接但 Safari 打不开网页怎么办？',
         answer: '先断开连接确认本地网络正常，再点击配置卡片上的刷新按钮更新订阅，或进入 Proxies 页面更换其他节点后重连。求助排查时请提供报错提示，但隐藏订阅链接与账号密钥。',
+      },
+      {
+        question: '在 App Store 搜索不到 Hiddify 怎么办？',
+        answer: '该应用在部分地区商店未上架。请使用已上架地区（如美区）的本人 Apple 账户登录商店后再搜索下载，不要使用不可信的共享账户。',
       },
     ],
   },

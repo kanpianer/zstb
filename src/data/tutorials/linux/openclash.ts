@@ -10,11 +10,11 @@ export const openclash: SoftwareTool = {
   description: 'OpenClash 是安装在 OpenWrt 路由器上的代理插件，可在路由器管理页面导入订阅、选择节点，让经过这台路由器的设备按规则使用代理。需要自行准备节点服务。',
   iconName: 'Router',
   badgeText: 'OpenWrt 插件',
-  updatedAt: '2026-11-13',
+  updatedAt: '2026-12-07',
   isOpenSource: true,
   license: 'MIT（插件）；内核许可证另计',
   releasedAt: '2019-05-29',
-  latestVersion: 'v0.48.002（2026-11-13 核查）',
+  latestVersion: 'v0.48.002（2026-12-07 核查）',
   updatePath: 'src/data/tutorials/linux/openclash.ts',
   githubRepo: 'https://github.com/vernesong/OpenClash',
   officialSite: 'https://github.com/vernesong/OpenClash#readme',
@@ -65,10 +65,9 @@ export const openclash: SoftwareTool = {
       }
     ],
     "advancedRules": [
-      "更新订阅：服务商调整节点后，在“配置订阅”里更新；确认成功后重新选择可用节点。需要自动更新时，再设置合适的更新周期。",
-      "切换节点和模式：在控制面板中换节点；日常使用规则模式，全局模式只用于临时测试，测试后切回规则模式。",
-      "让部分设备不走代理：有电视、办公设备不需要代理时，按插件的访问控制说明设置该设备绕过。每次只调整一台设备并验证。",
-      "备份可用配置：调整前下载当前配置并保留路由器备份。更新插件或内核后，先用一台设备测试，再让家人继续使用。"
+      "运行模式与规则分流：日常使用「Fake-IP（增强）」或「Redir-Host」配合规则模式，在控制面板按需切换节点；全局模式只用于临时排查。",
+      "定时更新订阅与内核：在「配置订阅」中设置自动更新周期；在「版本更新」中按需升级插件与 Mihomo 内核，升级前先备份当前可用配置。",
+      "局域网访问控制：如有电视、打印机或办公设备不需走代理，可在「访问控制」中设置指定局域网设备绕过代理，调整后逐台验证。"
     ],
     "faq": [
       {

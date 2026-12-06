@@ -10,11 +10,11 @@ export const flclash: SoftwareTool = {
   "description": "FlClash 是基于 Mihomo 的代理客户端，Android 版支持订阅配置、节点选择和分应用连接。",
   "iconName": "Smartphone",
   "badgeText": "Clash 多平台客户端",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-07",
   "isOpenSource": true,
   "license": "GPL-3.0",
   "releasedAt": "2024-04-30",
-  "latestVersion": "v0.9.3（2026-11-13 核查；以官方发布页为准）",
+  "latestVersion": "v0.9.5（2026-12-07 核查；以官方发布页为准）",
   "updatePath": "src/data/tutorials/android/flclash.ts",
   "githubRepo": "https://github.com/chen08209/FlClash",
   "officialSite": "https://github.com/chen08209/FlClash",
@@ -56,13 +56,14 @@ export const flclash: SoftwareTool = {
       { "stepNumber": 5, "title": "浏览器验证与关闭", "description": "打开浏览器，分别访问日常网站和需要代理的网站。确认网页能加载，而不只看 VPN 图标或延迟。用完返回 FlClash 停止连接，确认系统 VPN 状态已断开。" }
     ],
     "advancedRules": [
-      "更新订阅：在配置管理中更新当前订阅，确认更新成功后检查所选节点是否仍可用。",
-      "分应用使用：在分应用控制中选择需要连接的应用，确认是包含还是排除模式，保存后重新连接测试。",
-      "切换线路：在策略组中改选另一节点；如果配置提供自动选择组，也可选用它，再用常用网站验证效果。"
+      "代理模式与订阅自动更新：日常保持「规则」模式；在配置管理中设置订阅定时更新或手动刷新，更新后确认所选节点仍可用。",
+      "分应用代理（访问控制）：在分应用控制中选择仅代理指定应用（白名单）或绕过国内应用（黑名单），保存后重新连接生效。",
+      "多配置切换与策略组选择：可在多份订阅配置间随时切换；在策略组中切换手动节点或自动测速组，并用常用网站验证效果。"
     ],
     "faq": [
       { "question": "配置导入失败怎么办？", "answer": "检查链接是否完整、订阅是否过期，并向服务方索取 Clash / Mihomo YAML 格式。网页地址、单节点链接和 Base64 节点列表不能直接当作完整配置。" },
-      { "question": "有 VPN 图标却打不开网页怎么办？", "answer": "先停止连接，确认手机网络正常；再检查当前配置与策略组、换一个节点并重连。只有某个应用失败时检查分应用范围；仍失败可查看日志，求助前隐藏链接和密码。" }
+      { "question": "有 VPN 图标却打不开网页怎么办？", "answer": "先停止连接，确认手机网络正常；再检查当前配置与策略组、换一个节点并重连。只有某个应用失败时检查分应用范围；仍失败可查看日志，求助前隐藏链接和密码。" },
+      { "question": "锁屏或切换到后台后经常断连怎么办？", "answer": "在系统电池与后台管理设置中允许 FlClash 后台运行并关闭省电限制；同时确认未开启其他会抢占 VPN 的应用。" }
     ]
   },
   "changelog": []

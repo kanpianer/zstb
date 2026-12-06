@@ -5,11 +5,11 @@ export const singBoxMac: SoftwareTool = {
   "shortName": "sing-box",
   "iconName": "Box",
   "badgeText": "官方核心客户端",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-07",
   "isOpenSource": true,
   "license": "GPL-3.0-or-later（核心另有名称/关联声明限制；以各仓库 LICENSE 为准）",
   "releasedAt": "2022-08-26",
-  "latestVersion": "1.14.4（GitHub release，2026-10-24 发布）",
+  "latestVersion": "1.14.8（GitHub release，2026-12-06 发布）",
   "releasesUrl": "https://github.com/SagerNet/sing-box/releases",
   "officialSite": "https://sing-box.sagernet.org",
   "id": "sing-box-mac",
@@ -79,10 +79,9 @@ export const singBoxMac: SoftwareTool = {
       }
     ],
     "advancedRules": [
-      "配置更新：使用 Remote Profile 时，节点失效先更新配置；下载地址必须返回完整 sing-box JSON，不是普通节点列表。",
-      "节点选择：配置提供 selector 分组时可手动切换节点；提供 urltest 分组时可使用自动选择，具体行为由配置决定。",
-      "路由与 DNS：先保留服务商提供的配置；需要分流时备份原文件，再按配置说明调整，不要直接套用其他客户端的规则。",
-      "升级备份：升级前导出或备份配置，并按当前核心版本查阅 [迁移指南](https://sing-box.sagernet.org/migration/)。"
+      "远端配置更新：使用 Remote Profile 时开启定时或手动更新，地址须返回完整 sing-box JSON 而非普通节点列表；更新前建议保留可用副本。",
+      "策略组与模式切换：配置提供 selector / urltest 分组或多个 clash_mode 时，可在 Dashboard 中切换节点、自动测速组或运行模式。",
+      "版本升级与配置迁移：升级应用或核心前先导出备份配置，并按当前核心版本查阅 [迁移指南](https://sing-box.sagernet.org/migration/) 处理已移除字段。"
     ],
     "faq": [
       {

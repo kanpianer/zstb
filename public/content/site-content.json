@@ -11,10 +11,10 @@
       "description": "Shadowrocket 是 iPhone / iPad 上的规则型代理客户端，可导入兼容订阅并按规则连接。购买软件不包含节点或代理服务。",
       "iconName": "Rocket",
       "badgeText": "轻量规则代理",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": false,
       "license": "专有软件",
-      "price": "美国 App Store：US$2.99（2026-11-13）",
+      "price": "美国 App Store：US$2.99（2026-12-07 核查）",
       "releasedAt": "2015-04-14",
       "latestVersion": "2.2.93（美国商店 API；2026-10-29 发布）",
       "updatePath": "src/data/tutorials/ios/shadowrocket.ts",
@@ -78,9 +78,9 @@
           }
         ],
         "advancedRules": [
-          "更新节点：使用订阅更新功能获取最新节点；更新后检查所选线路，避免继续使用已删除的节点。",
-          "导入规则：需要分流时，从可信来源导入规则文件并选择使用，建议使用带分流规则的机场，或者自己手动添加分流规则，这样访问国内的 app 和网站时是直连，而不会 IP 绕到地球的另一边让国内 app 和网站变得很卡，甚至不能访问；修改前备份原配置，再用常用网站测试。",
-          "排查域名问题：在网页打不开时查看应用的 DNS 记录，记下失败域名并检查规则；分享记录前隐藏私人域名和访问记录。普通代理不需要开启 HTTPS 解密或安装根证书。"
+          "规则分流设置：日常建议保持「配置（Config）」模式，并使用带分流规则的订阅或导入可信规则（如 [Shadowrocket-ADBlock-Rules-Forever](https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever)），让国内网站与应用直连而不绕行；切换规则前先备份原配置。",
+          "订阅自动更新：在「设置 → 订阅」中开启「打开时更新」或定时后台更新，节点变更后自动同步；更新后检查当前所选线路是否仍可用。",
+          "按需连接（On Demand）：在「设置 → 按需连接」中按需配置 Wi-Fi / 蜂窝网络自动重连策略，减少锁屏或切换网络后的断连；排查网络异常时建议先关闭。"
         ],
         "faq": [
           {
@@ -109,12 +109,12 @@
       "description": "本文介绍 ProjectClash 的 Clash - Rule Based Proxy（App Store ID 6794257189）。它可导入 Clash / mihomo 配置、选择节点并按规则连接，需自行准备代理服务。",
       "iconName": "Zap",
       "badgeText": "规则分流代理",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0（客户端仓库；依赖许可分别适用）",
-      "price": "美国 App Store：免费（2026-11-13 核查）",
+      "price": "美国 App Store：免费（2026-12-07 核查）",
       "releasedAt": "2026-08-20",
-      "latestVersion": "1.0.14（美国商店 API；2026-11-07 发布）",
+      "latestVersion": "1.0.19（美国商店 API；2026-11-27 发布）",
       "updatePath": "src/data/tutorials/ios/clash-ios.ts",
       "officialSite": "https://clash.md/platforms/ios",
       "githubRepo": "https://github.com/ProjectClash/Clash-Client",
@@ -177,9 +177,9 @@
           }
         ],
         "advancedRules": [
-          "切换配置：在 Profile Center / Profiles 中选择另一份已导入配置，再检查其策略组选中了哪个节点。",
-          "自动选节点：如果配置提供自动选择组，可在 Proxies / Nodes 中选用它，再通过常用网站验证效果；没有该组时仍手动选节点。",
-          "规则分流：日常选择 Rule 模式并检查当前策略组；若某网站连接异常，先恢复原配置对比，避免一次修改多项规则。"
+          "运行模式切换：日常使用「Rule（规则）」模式按配置自动分流；临时排查单个网站连通性时可切至「Global（全局）」，测试结束后切回 Rule。",
+          "自动测速选组：如果配置提供自动选择（URL-Test）策略组，可在「代理 / 节点」中选用它，由客户端自动挑选低延迟线路；没有该分组时手动选节点。",
+          "配置更新与切换：在「配置中心（Profile Center）」中更新订阅或切换多份已导入配置，更新或切换后需重新确认策略组选中的节点。"
         ],
         "faq": [
           {
@@ -189,6 +189,10 @@
           {
             "question": "连接后网页打不开怎么办？",
             "answer": "先断开 VPN 确认原网络可用，再检查当前配置、换节点并重连。只有部分网站失败时检查 Rule 模式的规则和策略组；求助前隐藏配置里的密码与订阅令牌。"
+          },
+          {
+            "question": "开启后国内网站或应用也变慢怎么办？",
+            "answer": "检查「代理」页是否误选为 Global 全局模式或配置缺少国内直连规则；请切回 Rule 模式并确认对应策略组未误选为全局代理。"
           }
         ]
       },
@@ -199,18 +203,18 @@
       "shortName": "sing-box",
       "iconName": "Box",
       "badgeText": "官方核心客户端",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0-or-later（核心另有名称/关联声明限制；以各仓库 LICENSE 为准）",
       "releasedAt": "2026-08-31",
-      "latestVersion": "App Store 1.14.8（2026-10-24）；核心 release 1.14.4",
+      "latestVersion": "App Store 1.14.10（2026-12-02）；核心 release 1.14.8",
       "releasesUrl": "https://github.com/SagerNet/sing-box/releases",
       "officialSite": "https://sing-box.sagernet.org",
       "id": "sing-box-ios",
       "system": "ios",
       "category": "apple",
       "updatePath": "src/data/tutorials/ios/sing-box-ios.ts",
-      "price": "美国 App Store：免费（2026-11-13 核查）",
+      "price": "美国 App Store：免费（2026-12-07 核查）",
       "specs": {
         "compatibility": "iOS 15.0 / iPadOS 15.0 或更高",
         "architecture": "iPhone / iPad（以商店兼容列表为准）",
@@ -306,10 +310,10 @@
       "description": "Hiddify 是基于 sing-box 与 Xray 特性的免费开源无广告代理客户端，支持多种订阅格式与协议，使用前需自行准备服务方提供的订阅或节点。",
       "iconName": "Shield",
       "badgeText": "多格式开源代理",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0（附 Hiddify 扩展条款，含非商用及名称/界面限制，见 LICENSE.md）",
-      "price": "美国 App Store：免费（2026-12-01 核查）",
+      "price": "美国 App Store：免费（2026-12-07 核查）",
       "releasedAt": "2024-10-31",
       "latestVersion": "5.9.15（美国商店 API；2026-11-25 发布）",
       "updatePath": "src/data/tutorials/ios/hiddify.ts",
@@ -375,9 +379,9 @@
           }
         ],
         "advancedRules": [
-          "更新与切换订阅：点击首页配置卡片左侧的双箭头刷新按钮即可更新节点列表；点击配置卡片本身可在多个已添加的订阅之间切换或管理。",
-          "服务模式设置：在首页底部打开「Quick settings（快捷设置）」，可切换 VPN 模式（默认，接管设备流量）或仅本地代理模式，也可按需开启局域网连接共享。",
-          "备份与分享配置：在配置列表中点击配置左侧的三点菜单，可生成二维码或复制订阅链接以便在其他设备导入；链接含节点凭据，请妥善保管。"
+          "订阅更新与切换：点击首页配置卡片左侧的双箭头刷新按钮即可更新节点列表；点击配置卡片本身可设置自动更新频率或在多份订阅间切换。",
+          "服务模式与局域网共享：在首页底部打开「Quick settings（快捷设置）」，可切换 VPN 模式（默认，接管整机流量）或仅本地代理模式，也可按需开启局域网连接共享。",
+          "地区分流规则设置：在设置中启用与所在地区匹配的绕过/分流规则（如中国大陆直连规则），避免国内应用和网站绕行代理；调整后重新连接生效。"
         ],
         "faq": [
           {
@@ -387,6 +391,10 @@
           {
             "question": "已连接但 Safari 打不开网页怎么办？",
             "answer": "先断开连接确认本地网络正常，再点击配置卡片上的刷新按钮更新订阅，或进入 Proxies 页面更换其他节点后重连。求助排查时请提供报错提示，但隐藏订阅链接与账号密钥。"
+          },
+          {
+            "question": "在 App Store 搜索不到 Hiddify 怎么办？",
+            "answer": "该应用在部分地区商店未上架。请使用已上架地区（如美区）的本人 Apple 账户登录商店后再搜索下载，不要使用不可信的共享账户。"
           }
         ]
       },
@@ -402,11 +410,11 @@
       "description": "Clash Verge Rev 是基于 Tauri 的 Mihomo 桌面客户端，延续 Clash Verge 项目；官方仓库仍有发布活动。",
       "iconName": "Laptop",
       "badgeText": "Mihomo 客户端",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0（详见项目许可证）",
       "releasedAt": "2023-11-22",
-      "latestVersion": "v2.5.10（2026-11-13 核查；以官方发布页为准）",
+      "latestVersion": "v2.5.10（2026-12-07 核查；以官方发布页为准）",
       "updatePath": "src/data/tutorials/macos/clash-verge-rev-mac.ts",
       "githubRepo": "https://github.com/clash-verge-rev/clash-verge-rev",
       "officialSite": "https://www.clashverge.dev",
@@ -468,10 +476,9 @@
           }
         ],
         "advancedRules": [
-          "订阅更新：节点失效时在订阅管理中更新配置，再测试和选择节点；更新后确认当前配置没有选错。",
-          "代理模式：日常使用规则模式；全局模式可临时用于排查，测试结束后切回规则模式。",
-          "TUN 接管：遇到不遵循系统代理的应用时，再按官方说明安装或检查服务模式并启用 TUN；按提示授权，断网先关闭并排查其他 VPN。",
-          "开机启动：确认连接稳定后，再在设置中开启开机启动；重启后检查系统代理状态，避免同时启动多个代理客户端。"
+          "代理模式与订阅更新：日常保持「规则（Rule）」模式，仅排查时临时切换「全局」；节点失效时在「订阅」页更新配置并重选节点。",
+          "TUN 虚拟网卡接管：当终端、开发工具或桌面应用不遵循系统代理时，按官方说明安装服务模式并开启 TUN；按提示授权，断网先关闭 TUN 并排查其他 VPN。",
+          "开机自启与静默启动：确认连接稳定后在「设置」中开启开机自启；重启后检查系统代理是否已按需开启，避免同时运行多个代理客户端。"
         ],
         "faq": [
           {
@@ -481,6 +488,10 @@
           {
             "question": "TUN 启动失败怎么办？",
             "answer": "先关闭 TUN 保持基本上网，再检查服务模式是否安装、系统授权是否完成及是否有其他 VPN 冲突。根据内核和服务日志排查，不要反复盲目授权。"
+          },
+          {
+            "question": "退出客户端后浏览器无法上网怎么办？",
+            "answer": "重新打开客户端关闭系统代理和 TUN 再退出；若仍异常，打开 macOS「系统设置 → 网络 → 代理」检查并关闭残留的手动代理配置。"
           }
         ]
       },
@@ -496,7 +507,7 @@
       "description": "本文介绍 ProjectClash 的 Apple 客户端 Clash，使用 ProjectClash Clash Core（商店说明基于 mihomo），不是 ClashX、Clash for Windows 或旧 Clash 内核本身。官网提供 Mac App Store 入口，源码仓库公开客户端、扩展和构建说明。",
       "iconName": "Zap",
       "badgeText": "规则分流代理",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0（客户端仓库；依赖许可分别适用）",
       "price": "美国商店页面显示免费；以 macOS 购买页为准",
@@ -563,10 +574,9 @@
           }
         ],
         "advancedRules": [
-          "配置管理：在 Profiles 中管理常用配置；更新配置后确认仍选中了需要使用的那一份。",
-          "节点切换：连接慢时先测试策略组内的节点，再切换到可用节点，不必反复重装。",
-          "规则分流：日常保留 Rule 模式；需要按应用分流时，参考 [Mac 使用指南](https://clash.md/guide/macos) 配置进程名或路径规则，修改前备份。",
-          "菜单栏控制：连接后可在菜单栏查看状态和切换；离开电脑前确认是否还需要保持 VPN 连接。"
+          "运行模式与规则分流：日常保留「Rule（规则）」模式；需要按应用或进程分流时，参考 [Mac 使用指南](https://clash.md/guide/macos) 配置进程名或路径规则，修改前先备份配置。",
+          "菜单栏快捷控制：连接后可在系统顶部菜单栏查看当前状态、切换节点或切换规则/全局模式，无需反复打开主窗口。",
+          "配置更新与切换：在侧栏「Profiles（配置）」中更新订阅或切换多份配置；切换或更新后请核对策略组选中的线路是否正确。"
         ],
         "faq": [
           {
@@ -576,6 +586,10 @@
           {
             "question": "规则模式下某个应用走错路线？",
             "answer": "检查该连接匹配的规则和策略组；Rule 按配置执行，不会自动保证所有国内网站都直连。"
+          },
+          {
+            "question": "为什么没有单独的系统代理开关？",
+            "answer": "该客户端使用 Apple NE Packet Tunnel 系统级 VPN 隧道接管流量，无需额外桌面式系统代理或 TUN 开关；若特定请求异常请检查配置规则。"
           }
         ]
       },
@@ -591,11 +605,11 @@
       "description": "Clash Party 是原 Mihomo Party 更名后的桌面代理客户端，使用 Electron 与 Mihomo 系列内核；当前官方仓库和发布页仍有活动。",
       "iconName": "Sparkles",
       "badgeText": "Mihomo 桌面客户端",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0（详见项目许可证）",
       "releasedAt": "2024-08-13",
-      "latestVersion": "v2.0.4（2026-11-13 核查；以官方发布页为准）",
+      "latestVersion": "v2.0.5（2026-12-07 核查；以官方发布页为准）",
       "updatePath": "src/data/tutorials/macos/clash-party-mac.ts",
       "githubRepo": "https://github.com/mihomo-party-org/clash-party",
       "officialSite": "https://clashparty.org",
@@ -632,7 +646,7 @@
           {
             "stepNumber": 1,
             "title": "从官方渠道下载安装",
-            "description": "从官方发布页下载 macOS 安装包：Apple Silicon 选 arm64，Intel 选 x64。当前 v2.0.4 提供 PKG，双击并按系统安装器完成安装，然后打开应用；涉及系统辅助程序（Helper）时仅对可信官方安装包授权。"
+            "description": "从官方发布页下载 macOS 安装包：Apple Silicon 选 arm64，Intel 选 x64。官方当前发布页提供 PKG 安装包，双击并按系统安装器完成安装后打开应用；涉及系统辅助程序（Helper）时仅对可信官方安装包授权。"
           },
           {
             "stepNumber": 2,
@@ -657,10 +671,9 @@
           }
         ],
         "advancedRules": [
-          "订阅更新：节点失效时先在订阅管理中更新，再重新选择可用节点；不要把订阅链接发到公共转换站。",
-          "代理模式：日常使用规则模式；临时切换全局模式排查问题后，记得切回规则模式。",
-          "TUN 接管：仅在目标应用不遵循系统代理时按需启用，并按 macOS 提示授权 Helper；断网先关闭 TUN，检查是否与其他 VPN 冲突。",
-          "配置备份：使用覆写或 WebDAV 前先备份；备份可能含订阅凭据，只保存到可信且权限受控的位置。"
+          "代理模式与订阅更新：日常使用规则模式，仅排查时临时切换全局；节点失效时在订阅管理中更新配置并重新选择可用节点。",
+          "TUN 接管设置：仅在目标应用不遵循系统代理时按需启用 TUN，并按 macOS 提示授权 Helper；断网先关闭 TUN 并检查是否与其他 VPN 冲突。",
+          "配置覆写与备份：使用规则/DNS 覆写或 WebDAV 同步前先导出本地备份；备份含订阅凭据，只保存到可信且权限受控的位置。"
         ],
         "faq": [
           {
@@ -670,6 +683,10 @@
           {
             "question": "浏览器可用，其他应用却连不上？",
             "answer": "该应用可能不遵循系统代理，可按需尝试 TUN。TUN 需要系统权限；启用后断网则先关闭，并检查其他 VPN 和日志。"
+          },
+          {
+            "question": "退出客户端后浏览器无法上网怎么办？",
+            "answer": "重新打开 Clash Party 关闭系统代理与 TUN 再退出；若仍异常，请在 macOS「系统设置 → 网络 → 代理」中关闭残留的手动代理。"
           }
         ]
       },
@@ -680,11 +697,11 @@
       "shortName": "sing-box",
       "iconName": "Box",
       "badgeText": "官方核心客户端",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0-or-later（核心另有名称/关联声明限制；以各仓库 LICENSE 为准）",
       "releasedAt": "2022-08-26",
-      "latestVersion": "1.14.4（GitHub release，2026-10-24 发布）",
+      "latestVersion": "1.14.8（GitHub release，2026-12-06 发布）",
       "releasesUrl": "https://github.com/SagerNet/sing-box/releases",
       "officialSite": "https://sing-box.sagernet.org",
       "id": "sing-box-mac",
@@ -754,10 +771,9 @@
           }
         ],
         "advancedRules": [
-          "配置更新：使用 Remote Profile 时，节点失效先更新配置；下载地址必须返回完整 sing-box JSON，不是普通节点列表。",
-          "节点选择：配置提供 selector 分组时可手动切换节点；提供 urltest 分组时可使用自动选择，具体行为由配置决定。",
-          "路由与 DNS：先保留服务商提供的配置；需要分流时备份原文件，再按配置说明调整，不要直接套用其他客户端的规则。",
-          "升级备份：升级前导出或备份配置，并按当前核心版本查阅 [迁移指南](https://sing-box.sagernet.org/migration/)。"
+          "远端配置更新：使用 Remote Profile 时开启定时或手动更新，地址须返回完整 sing-box JSON 而非普通节点列表；更新前建议保留可用副本。",
+          "策略组与模式切换：配置提供 selector / urltest 分组或多个 clash_mode 时，可在 Dashboard 中切换节点、自动测速组或运行模式。",
+          "版本升级与配置迁移：升级应用或核心前先导出备份配置，并按当前核心版本查阅 [迁移指南](https://sing-box.sagernet.org/migration/) 处理已移除字段。"
         ],
         "faq": [
           {
@@ -790,11 +806,11 @@
       "description": "v2rayNG 是基于 Xray-core 的 Android 代理客户端，可通过订阅、节点链接或二维码添加线路，需自行准备代理服务。",
       "iconName": "Smartphone",
       "badgeText": "轻量代理客户端",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0",
       "releasedAt": "2019-05-15",
-      "latestVersion": "2.3.15（2026-11-13 核查；以官方发布页为准）",
+      "latestVersion": "2.3.15（2026-12-07 核查；以官方发布页为准）",
       "updatePath": "src/data/tutorials/android/v2rayng.ts",
       "githubRepo": "https://github.com/2dust/v2rayNG",
       "officialSite": "https://github.com/2dust/v2rayNG",
@@ -882,11 +898,11 @@
       "description": "FlClash 是基于 Mihomo 的代理客户端，Android 版支持订阅配置、节点选择和分应用连接。",
       "iconName": "Smartphone",
       "badgeText": "Clash 多平台客户端",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0",
       "releasedAt": "2024-04-30",
-      "latestVersion": "v0.9.3（2026-11-13 核查；以官方发布页为准）",
+      "latestVersion": "v0.9.5（2026-12-07 核查；以官方发布页为准）",
       "updatePath": "src/data/tutorials/android/flclash.ts",
       "githubRepo": "https://github.com/chen08209/FlClash",
       "officialSite": "https://github.com/chen08209/FlClash",
@@ -949,9 +965,9 @@
           }
         ],
         "advancedRules": [
-          "更新订阅：在配置管理中更新当前订阅，确认更新成功后检查所选节点是否仍可用。",
-          "分应用使用：在分应用控制中选择需要连接的应用，确认是包含还是排除模式，保存后重新连接测试。",
-          "切换线路：在策略组中改选另一节点；如果配置提供自动选择组，也可选用它，再用常用网站验证效果。"
+          "代理模式与订阅自动更新：日常保持「规则」模式；在配置管理中设置订阅定时更新或手动刷新，更新后确认所选节点仍可用。",
+          "分应用代理（访问控制）：在分应用控制中选择仅代理指定应用（白名单）或绕过国内应用（黑名单），保存后重新连接生效。",
+          "多配置切换与策略组选择：可在多份订阅配置间随时切换；在策略组中切换手动节点或自动测速组，并用常用网站验证效果。"
         ],
         "faq": [
           {
@@ -961,6 +977,10 @@
           {
             "question": "有 VPN 图标却打不开网页怎么办？",
             "answer": "先停止连接，确认手机网络正常；再检查当前配置与策略组、换一个节点并重连。只有某个应用失败时检查分应用范围；仍失败可查看日志，求助前隐藏链接和密码。"
+          },
+          {
+            "question": "锁屏或切换到后台后经常断连怎么办？",
+            "answer": "在系统电池与后台管理设置中允许 FlClash 后台运行并关闭省电限制；同时确认未开启其他会抢占 VPN 的应用。"
           }
         ]
       },
@@ -976,11 +996,11 @@
       "description": "ClashMetaForAndroid（简称 CMFA）是运行在 Android 上的开源规则代理工具，基于开源 Mihomo（Clash.Meta）内核开发，支持多种现代化代理协议、分应用代理及订阅配置。",
       "iconName": "Smartphone",
       "badgeText": "Mihomo 规则代理",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0",
       "releasedAt": "2022-06-07",
-      "latestVersion": "v2.11.37（2026-11-13 核查；以官方发布页为准）",
+      "latestVersion": "v2.11.37（2026-12-07 核查；以官方发布页为准）",
       "updatePath": "src/data/tutorials/android/clash-meta-android.ts",
       "githubRepo": "https://github.com/MetaCubeX/ClashMetaForAndroid",
       "officialSite": "https://github.com/MetaCubeX/ClashMetaForAndroid",
@@ -1043,8 +1063,8 @@
         ],
         "advancedRules": [
           "定时更新订阅：在「配置」列表中点击订阅旁边的菜单，可手动刷新节点，或设置自动定时更新周期。",
-          "分应用代理：在「设置」-「网络」-「分应用代理」中启用该功能，可选择只允许特定应用走代理（绕过国内应用）。",
-          "切换内核功能：在「设置」中可按需开启 TUN 模式或 DNS 覆写，日常使用默认配置即可满足需求。"
+          "分应用代理（访问控制）：在「设置」-「网络」-「分应用代理」中启用该功能，可设置仅允许指定应用走代理，或绕过国内常用应用。",
+          "运行模式与配置覆写：日常保持「规则」模式；如需调整 DNS 或分流规则，可在「设置 → 覆写」中按需配置，异常时关闭覆写即可恢复默认。"
         ],
         "faq": [
           {
@@ -1054,6 +1074,10 @@
           {
             "question": "导入订阅时提示解析失败或下载超时？",
             "answer": "确认填写的链接格式为标准的 Clash / Mihomo 订阅（通常为 YAML 格式），而非网页登录链接或单节点二维码链接。网络不稳定时可切换至移动数据网络后重试。"
+          },
+          {
+            "question": "开启代理后国内应用打不开或变慢怎么办？",
+            "answer": "检查「代理」页面是否误切为全局（Global）模式，或未在分应用代理中排除国内应用；切回「规则」模式或按需开启分应用绕过即可。"
           }
         ]
       },
@@ -1064,11 +1088,11 @@
       "shortName": "sing-box",
       "iconName": "Box",
       "badgeText": "官方核心客户端",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0-or-later（核心另有名称/关联声明限制；以各仓库 LICENSE 为准）",
       "releasedAt": "2022-12-02",
-      "latestVersion": "1.14.4（GitHub release，2026-10-24 发布）",
+      "latestVersion": "1.14.8（GitHub release，2026-12-06 发布）",
       "releasesUrl": "https://github.com/SagerNet/sing-box/releases",
       "officialSite": "https://sing-box.sagernet.org",
       "id": "sing-box-android",
@@ -1172,11 +1196,11 @@
       "iconName": "Smartphone",
       "badgeText": "多协议代理客户端",
       "hidden": true,
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0-or-later",
       "releasedAt": "2023-03-15",
-      "latestVersion": "1.4.2（2026-11-13 核查；以官方发布页为准）",
+      "latestVersion": "1.4.2（2026-12-07 核查；以官方发布页为准）",
       "updatePath": "src/data/tutorials/android/nekobox-android.ts",
       "githubRepo": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
       "officialSite": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
@@ -1272,11 +1296,11 @@
       "description": "v2rayN 是支持 Windows、Linux 和 macOS 的图形客户端，可管理 Xray、sing-box 等内核。本篇介绍 Windows 发布包、订阅导入、节点选择及系统代理；协议能否使用取决于客户端、所选内核与服务端配置的共同支持。",
       "iconName": "Monitor",
       "badgeText": "多内核客户端",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0",
       "releasedAt": "2019-07-30",
-      "latestVersion": "7.25.6（2026-11-13 核查）",
+      "latestVersion": "7.25.6（2026-12-07 核查）",
       "updatePath": "src/data/tutorials/windows/v2rayn.ts",
       "githubRepo": "https://github.com/2dust/v2rayN",
       "officialSite": "https://github.com/2dust/v2rayN/wiki",
@@ -1340,10 +1364,9 @@
           }
         ],
         "advancedRules": [
-          "路由模式：日常先用绕过大陆；排查单个网站时可临时切换全局代理，测试后恢复。",
-          "订阅更新：服务方增加或更换节点后更新订阅，再检查活动服务器是否仍然可用。",
-          "TUN 模式：仅在应用不遵循系统代理时尝试，按官方说明配置权限、DNS 和路由，不需要时关闭。",
-          "局域网访问：只在需要给其他设备共享时开启，并限制防火墙访问范围，勿向公网开放。"
+          "路由模式与订阅更新：日常保持「绕过大陆」路由并定期更新订阅；排查单个网站时可临时切换全局路由，测试后恢复。",
+          "TUN 模式（虚拟网卡）：仅在游戏、终端等应用不遵循系统代理时开启 TUN 模式（需提升权限并正确配置路由），不用时关闭。",
+          "开机自启与局域网共享：确认稳定后再开启开机自启；仅在需要给同局域网设备共享代理时开启允许局域网连接，注意限制防火墙范围。"
         ],
         "faq": [
           {
@@ -1353,6 +1376,10 @@
           {
             "question": "退出后无法联网怎么办？",
             "answer": "重新打开软件并清除系统代理，或关闭 Windows 设置中残留的手动代理；用过 TUN 时也要关闭它。"
+          },
+          {
+            "question": "部分应用或终端不走代理怎么办？",
+            "answer": "系统代理只对遵循系统设置的浏览器和应用生效。可在对应应用内填入 v2rayN 本地代理端口，或按需开启 TUN 模式。"
           }
         ]
       },
@@ -1368,11 +1395,11 @@
       "description": "Clash Verge Rev 是基于 Tauri 的 Mihomo 桌面客户端，延续 Clash Verge 项目；官方仓库仍有发布活动。",
       "iconName": "Monitor",
       "badgeText": "Mihomo 桌面客户端",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0（详见项目许可证）",
       "releasedAt": "2023-11-22",
-      "latestVersion": "v2.5.10（2026-11-13 核查；以官方发布页为准）",
+      "latestVersion": "v2.5.10（2026-12-07 核查；以官方发布页为准）",
       "updatePath": "src/data/tutorials/windows/clash-verge-rev-win.ts",
       "githubRepo": "https://github.com/clash-verge-rev/clash-verge-rev",
       "officialSite": "https://www.clashverge.dev",
@@ -1434,10 +1461,9 @@
           }
         ],
         "advancedRules": [
-          "订阅更新：在订阅页面更新当前配置，服务方更换节点后重新检查选择的节点是否可用。",
-          "代理模式：日常使用规则模式；排查网站时可临时切换全局并选择节点，测试后切回规则模式。",
-          "TUN 模式：应用不遵循系统代理时再尝试，按官方说明安装或检查服务模式并批准必要权限；断网时先关闭 TUN。",
-          "开机启动：确认连接稳定后再按需开启；检查是否同时自动开启系统代理，不需要常驻时关闭。"
+          "代理模式与订阅更新：日常保持「规则（Rule）」模式，仅排查时临时切换全局；节点变化时在「订阅」页更新配置并重选可用节点。",
+          "TUN 模式（服务模式）：应用或终端不遵循系统代理时，先在设置中安装并启用服务模式再打开 TUN；出现断网先关闭 TUN 并检查其他 VPN。",
+          "开机自启与静默启动：确认稳定后在设置中开启开机自启；检查是否自动开启系统代理，避免多个代理软件同时开机启动冲突。"
         ],
         "faq": [
           {
@@ -1447,6 +1473,10 @@
           {
             "question": "退出后无法联网怎么办？",
             "answer": "重新打开软件并关闭系统代理和 TUN，再检查 Windows 是否残留本次使用的手动代理设置。"
+          },
+          {
+            "question": "开启系统代理后部分应用或终端仍直连怎么办？",
+            "answer": "部分程序不读取 Windows 系统代理。可在程序内单独配置本地混合代理端口，或安装服务模式后按需开启 TUN。"
           }
         ]
       },
@@ -1462,11 +1492,11 @@
       "description": "Clash Party（原 Mihomo Party）是使用 Mihomo 系列内核的桌面代理客户端。本篇从安装开始，带你完成订阅导入和浏览器连接。",
       "iconName": "Sparkles",
       "badgeText": "Mihomo 桌面客户端",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0（详见项目许可证）",
       "releasedAt": "2024-08-13",
-      "latestVersion": "v2.0.4（2026-11-13 核查；以官方发布页为准）",
+      "latestVersion": "v2.0.5（2026-12-07 核查；以官方发布页为准）",
       "updatePath": "src/data/tutorials/windows/clash-party-win.ts",
       "githubRepo": "https://github.com/mihomo-party-org/clash-party",
       "officialSite": "https://clashparty.org",
@@ -1554,11 +1584,11 @@
       "shortName": "sing-box",
       "iconName": "Box",
       "badgeText": "官方核心客户端",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0-or-later（核心另有名称/关联声明限制；以各仓库 LICENSE 为准）",
       "releasedAt": "2022-08-26",
-      "latestVersion": "1.14.4（GitHub release，2026-10-24 发布）",
+      "latestVersion": "1.14.8（GitHub release，2026-12-06 发布）",
       "releasesUrl": "https://github.com/SagerNet/sing-box/releases",
       "officialSite": "https://sing-box.sagernet.org",
       "id": "sing-box-win",
@@ -1634,10 +1664,9 @@
           }
         ],
         "advancedRules": [
-          "更新配置：先备份当前可用配置，再保存服务方的新配置；校验通过后停止旧进程并重新运行。",
-          "本地端口：端口被占用时，请服务方协助修改 mixed 入站端口，并同步修改 Windows 手动代理中的端口。仅本机使用时保持监听 127.0.0.1。",
-          "分流设置：需要某些网站直连时，请服务方在完整配置中调整路由规则，校验后重启，不要直接套用其他客户端的规则。",
-          "TUN 模式：只有需要接管不遵循系统代理的应用时再尝试；使用服务方提供的 TUN 完整配置，并在管理员 PowerShell 中运行，停止后检查网络恢复。"
+          "配置更新与校验：替换新配置前先备份旧 `config.json`，每次修改或更新后先执行 `.\\sing-box.exe check -c .\\config.json` 校验通过再重启。",
+          "本地端口与监听设置：端口被占用时，请服务方调整 mixed 入站端口并同步修改 Windows 手动代理端口；仅本机使用保持监听 `127.0.0.1`。",
+          "TUN 模式（管理员权限）：需要接管不遵循系统代理的程序时，改用服务方提供的 TUN 完整配置并在管理员 PowerShell 中运行，停止后确认网络恢复。"
         ],
         "faq": [
           {
@@ -1669,11 +1698,11 @@
       "description": "Clash Verge Rev 是使用 Mihomo 内核的图形代理客户端。导入兼容订阅、选择节点并开启系统代理后，即可用浏览器验证连接；软件不含节点服务。",
       "iconName": "Terminal",
       "badgeText": "Mihomo 桌面客户端",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "GPL-3.0（详见项目许可证）",
       "releasedAt": "2023-11-22",
-      "latestVersion": "v2.5.10（2026-11-13 核查；以官方发布页为准）",
+      "latestVersion": "v2.5.10（2026-12-07 核查；以官方发布页为准）",
       "updatePath": "src/data/tutorials/linux/clash-verge-rev-linux.ts",
       "githubRepo": "https://github.com/clash-verge-rev/clash-verge-rev",
       "officialSite": "https://www.clashverge.dev",
@@ -1737,10 +1766,9 @@
           }
         ],
         "advancedRules": [
-          "更新订阅：节点变少或不可用时，到“订阅”页面更新当前订阅，完成后重新选择节点。",
-          "切换节点：在“代理”页面测试延迟并换节点；日常保持“规则”模式，哪些网站直连由订阅规则决定。",
-          "让更多应用使用代理：只有浏览器可用、其他应用不行时，再按[官方快速入门](https://www.clashverge.dev/guide/quickstart.html)安装服务并尝试 TUN。需要管理员授权，出问题先关闭 TUN。",
-          "开机启动：确认连接稳定后，再在设置中开启开机启动；重启后检查系统代理是否开启，不要同时自动启动多个代理客户端。"
+          "代理模式与订阅更新：日常保持“规则”模式，在“订阅”页面更新配置后于“代理”页面重新测速选点。",
+          "TUN 虚拟网卡接管：浏览器可用但终端、Docker 等应用不走系统代理时，按[官方快速入门](https://www.clashverge.dev/guide/quickstart.html)安装服务并开启 TUN（需管理员授权）；出问题先关闭 TUN。",
+          "开机自启设置：确认连接稳定后在设置中开启开机自启；重启后检查系统代理是否启用，避免同时启动多个代理客户端。"
         ],
         "faq": [
           {
@@ -1769,11 +1797,11 @@
       "description": "v2rayA 在 Linux 后台运行，通过浏览器管理订阅、选择节点和连接。先完成本机浏览器代理，再按需开启更多功能；需要自行准备节点服务。",
       "iconName": "Globe",
       "badgeText": "Web 管理透明代理",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "AGPL-3.0-only；配套内核为 MPL-2.0",
       "releasedAt": "2019-11-01",
-      "latestVersion": "v2.5.15（2026-11-13 核查）",
+      "latestVersion": "v2.5.17（2026-12-07 核查）",
       "updatePath": "src/data/tutorials/linux/v2raya.ts",
       "githubRepo": "https://github.com/v2rayA/v2rayA",
       "officialSite": "https://github.com/v2rayA/v2rayA#readme",
@@ -1836,10 +1864,9 @@
           }
         ],
         "advancedRules": [
-          "更新或更换节点：在管理页面更新订阅，再选择其他节点并连接；速度慢时先换节点，不用急着修改底层参数。",
-          "按规则分流：需要部分网站直连时，先在面板选择合适的路由规则，再让浏览器使用应用规则的 HTTP 端口（默认 20172）。端口以当前设置为准。",
-          "让更多应用走代理：浏览器验证成功后，再考虑面板中的透明代理。它需要额外的系统权限和网络组件，按[官方说明](https://github.com/v2rayA/v2rayA#readme)选择模式；异常时先关闭透明代理。",
-          "开机启动服务：确认能正常使用后，可运行 `sudo systemctl enable v2raya`。不需要时用 `sudo systemctl disable v2raya` 取消；启动服务不等于所有应用自动走代理。"
+          "透明代理与分流规则：浏览器验证通过后，可在右上角「设置」中按需开启透明代理（如 redirect / tproxy / tun）并启用大陆白名单等规则分流模式；异常时先关闭透明代理。",
+          "更新订阅与规则端口：在管理页面更新订阅并重新选点；不开启透明代理时，可让浏览器连接带分流规则的 HTTP 端口（默认 20172，以实际设置为准）。",
+          "开机自启与访问控制：确认稳定后运行 `sudo systemctl enable v2raya` 设开机自启；保持监听 `127.0.0.1:2017` 或受防火墙保护的内网地址，勿向公网开放管理界面。"
         ],
         "faq": [
           {
@@ -1868,11 +1895,11 @@
       "description": "OpenClash 是安装在 OpenWrt 路由器上的代理插件，可在路由器管理页面导入订阅、选择节点，让经过这台路由器的设备按规则使用代理。需要自行准备节点服务。",
       "iconName": "Router",
       "badgeText": "OpenWrt 插件",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "MIT（插件）；内核许可证另计",
       "releasedAt": "2019-05-29",
-      "latestVersion": "v0.48.002（2026-11-13 核查）",
+      "latestVersion": "v0.48.002（2026-12-07 核查）",
       "updatePath": "src/data/tutorials/linux/openclash.ts",
       "githubRepo": "https://github.com/vernesong/OpenClash",
       "officialSite": "https://github.com/vernesong/OpenClash#readme",
@@ -1938,10 +1965,9 @@
           }
         ],
         "advancedRules": [
-          "更新订阅：服务商调整节点后，在“配置订阅”里更新；确认成功后重新选择可用节点。需要自动更新时，再设置合适的更新周期。",
-          "切换节点和模式：在控制面板中换节点；日常使用规则模式，全局模式只用于临时测试，测试后切回规则模式。",
-          "让部分设备不走代理：有电视、办公设备不需要代理时，按插件的访问控制说明设置该设备绕过。每次只调整一台设备并验证。",
-          "备份可用配置：调整前下载当前配置并保留路由器备份。更新插件或内核后，先用一台设备测试，再让家人继续使用。"
+          "运行模式与规则分流：日常使用「Fake-IP（增强）」或「Redir-Host」配合规则模式，在控制面板按需切换节点；全局模式只用于临时排查。",
+          "定时更新订阅与内核：在「配置订阅」中设置自动更新周期；在「版本更新」中按需升级插件与 Mihomo 内核，升级前先备份当前可用配置。",
+          "局域网访问控制：如有电视、打印机或办公设备不需走代理，可在「访问控制」中设置指定局域网设备绕过代理，调整后逐台验证。"
         ],
         "faq": [
           {
@@ -1970,7 +1996,7 @@
       "description": "通过 [不想搭梯](https://bxdt.sld.tw)（Web SSH）连接 VPS，按需选择下面一套教程即可。两套脚本建议分别在干净系统上安装，不要在同一台 VPS 上叠加运行。",
       "iconName": "Server",
       "badgeText": "VPS 图文教程",
-      "updatedAt": "2026-11-13",
+      "updatedAt": "2026-12-07",
       "isOpenSource": true,
       "license": "各项目许可证见源码仓库",
       "releasedAt": "未核实",
@@ -2057,8 +2083,9 @@
           }
         ],
         "advancedRules": [
-          "节点链接、二维码、UUID 和密钥等同于访问凭据，不要公开分享。截图二维码为随机示意，不能导入节点；请使用自己安装后生成的链接或二维码。",
-          "一键脚本会以 root 权限修改系统，执行前核对仓库与命令；已有业务的服务器请先备份。使用时遵守当地法律及服务商条款。"
+          "节点凭据与链接保护：节点链接、二维码、UUID 和密钥等同于访问凭据，不要公开分享。截图二维码为随机示意，不能导入节点；请使用自己安装后生成的链接或二维码。",
+          "系统备份与脚本管理：一键脚本会以 root 权限修改系统，已有业务的服务器请先做快照备份；使用八合一脚本安装后可通过 `vasma` 菜单管理节点、证书与端口。",
+          "防火墙与端口安全：仅放行 SSH 和节点实际使用的端口（Hysteria2 需放行 UDP），避免直接关闭系统防火墙或云安全组；遵守当地法律及服务商条款。"
         ],
         "faq": [
           {
@@ -2068,6 +2095,10 @@
           {
             "question": "手机能用，软路由不能用怎么办？",
             "answer": "确认软路由的代理内核支持该协议，且配置已保存并启用。可先重启路由器，通常能解决配置未生效的问题；若仍无法使用，再检查内核版本、DNS 和 UDP 连通性。"
+          },
+          {
+            "question": "八合一脚本申请 Let’s Encrypt 证书失败怎么办？",
+            "answer": "先确认域名已添加正确的 A / AAAA 记录并已生效、未开启 CDN 橙云代理，且 80/443 端口未被其他程序占用或被防火墙拦截；端口受限时可改用脚本支持的 DNS 验证。"
           }
         ]
       },

@@ -11,7 +11,7 @@ test('all 20 non-VPS tutorials retain stable IDs and traceable source paths', ()
   assert.equal(audited.length, 20);
   assert.equal(new Set(ALL_TOOLS.map(tool => tool.id)).size, 21);
   for (const tool of audited) {
-    assert.equal(tool.updatedAt, '2026-11-13', tool.id);
+    assert.equal(tool.updatedAt, '2026-12-07', tool.id);
     assert.equal(tool.updatePath, `src/data/tutorials/${tool.system}/${tool.id}.ts`, tool.id);
     assert.ok(existsSync(tool.updatePath), tool.id);
     assert.ok(tool.tutorial.steps.length >= 3, tool.id);
